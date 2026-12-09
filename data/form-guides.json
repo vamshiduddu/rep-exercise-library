@@ -1,7 +1,7 @@
 {
   "3200": {
-    "title": "Gym Visual · Landmine V-bar row",
-    "url": "https://gymvisual.com/videos/11450-landmine-bent-over-row-with-v-bar-plate-loaded.html",
+    "title": "PureGym · Landmine T-bar row",
+    "url": "https://www.youtube.com/watch?v=hYo72r8Ivso",
     "cues": [
       "Straddle the bar and hold a steady hip hinge.",
       "Pull the handle toward your lower ribs, then lower slowly."
@@ -10,18 +10,18 @@
     "qualifier": "Landmine V-bar setup; machine T-bar rows may differ."
   },
   "3666": {
-    "title": "Gym Visual · Incline treadmill walk",
-    "url": "https://gymvisual.com/videos/8115-walking-on-incline-treadmill.html",
+    "title": "Unbroken Fitness Solutions · Forward incline treadmill walk",
+    "url": "https://www.youtube.com/watch?v=45HnBCvrS7I",
     "cues": [
       "Stand tall with your eyes forward.",
       "Take comfortable steps and let your arms swing naturally."
     ],
     "avoid": "Leaning back on the handrails.",
-    "qualifier": "Incline shown; posture cues apply to a flat belt too."
+    "qualifier": "Forward incline walking demo. No need to match the incline or speed shown."
   },
   "personal-0": {
-    "title": "Gym Visual · Bent-over barbell row",
-    "url": "https://gymvisual.com/videos/1343-barbell-bent-over-row.html",
+    "title": "PureGym · Bent-over barbell row",
+    "url": "https://www.youtube.com/watch?v=FsK19s8eGFs",
     "cues": [
       "Hinge at the hips and hold that torso angle.",
       "Draw the bar toward your lower ribs and lower it smoothly."
@@ -29,8 +29,8 @@
     "avoid": "Jerking the bar by rising upright."
   },
   "0198": {
-    "title": "Gym Visual · Cable lat pulldown",
-    "url": "https://gymvisual.com/videos/14450-cable-lat-pulldown-full-range-of-motion.html",
+    "title": "StrengthLog · Overhand lat pulldown",
+    "url": "https://www.youtube.com/watch?v=3oKVLtxQQ6U",
     "cues": [
       "Secure your thighs under the pad.",
       "Pull toward your upper chest and guide the handle back up."
@@ -39,8 +39,8 @@
     "qualifier": "Standard front pulldown; your handle may differ."
   },
   "0150": {
-    "title": "Gym Visual · Wide-grip lat pulldown",
-    "url": "https://gymvisual.com/videos/6328-cable-wide-grip-lat-pulldown-female.html",
+    "title": "PureGym · Wide-grip lat pulldown",
+    "url": "https://www.youtube.com/watch?v=7JnP8dFbS14",
     "cues": [
       "Take an overhand grip just outside shoulder width.",
       "Lead with your elbows and pull the bar in front of your upper chest."
@@ -48,8 +48,8 @@
     "avoid": "Pulling behind your neck."
   },
   "0292": {
-    "title": "Gym Visual · Single-arm dumbbell row",
-    "url": "https://gymvisual.com/videos/8505-dumbbell-one-arm-bent-over-row-female.html",
+    "title": "PureGym · Single-arm dumbbell row",
+    "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw",
     "cues": [
       "Support your free hand on the bench; keep hips and shoulders square.",
       "Draw your elbow toward your hip and lower smoothly."
@@ -58,27 +58,28 @@
     "qualifier": "Bench-supported reference; the exact stance is unconfirmed."
   },
   "0180": {
-    "title": "Gym Visual · Low seated cable row",
-    "url": "https://gymvisual.com/videos/15166-cable-low-seated-row-with-v-bar-female.html",
+    "title": "PureGym · Seated cable row",
+    "url": "https://www.youtube.com/watch?v=lJoozxC0Rns",
     "cues": [
       "Brace your feet and sit tall with soft knees.",
       "Pull the handle toward your lower ribs."
     ],
     "avoid": "Rocking backward.",
-    "qualifier": "V-bar example; your attachment may differ."
+    "qualifier": "Check the handle and pad setup on your machine before using this reference."
   },
   "0239": {
-    "title": "Gym Visual · Straight-back seated cable row",
-    "url": "https://gymvisual.com/videos/8597-cable-straight-back-seated-row.html",
+    "title": "PureGym · Upright seated cable row",
+    "url": "https://www.youtube.com/watch?v=lJoozxC0Rns",
     "cues": [
       "Keep your torso upright and still.",
       "Pull elbows back, then reach forward under control."
     ],
-    "avoid": "Rounding your lower back as you reach."
+    "avoid": "Rounding your lower back as you reach.",
+    "qualifier": "Seated cable row reference with an upright torso; your machine may differ."
   },
   "0238": {
-    "title": "Gym Visual · Standing cable lat pushdown",
-    "url": "https://gymvisual.com/videos/9706-cable-standing-lat-pushdown-rope-equipment.html",
+    "title": "Strong Athlete · Straight-arm rope pulldown",
+    "url": "https://www.youtube.com/watch?v=EurcOa-r9r4",
     "cues": [
       "Keep a small, fixed bend in your elbows.",
       "Sweep the handle toward your thighs while keeping your torso still."
@@ -96,18 +97,18 @@
     "avoid": "Kicking or bouncing on the pad."
   },
   "seated-rope-face-pull": {
-    "title": "Gym Visual · Seated cable rope face pull",
-    "url": "https://gymvisual.com/videos/15719-cable-seated-face-pull-with-rope-male.html",
+    "title": "OriGym · Seated cable face pull",
+    "url": "https://www.youtube.com/watch?v=Mcu6gRwfQdc",
     "cues": [
       "Sit tall and bring the rope toward eye level.",
       "Separate the rope ends as your hands move beside your face."
     ],
     "avoid": "Leaning back or pulling down toward your chest.",
-    "qualifier": "Tentative match. The inline GIF shows a different exercise."
+    "qualifier": "Seated cable reference. Confirm that your trainer used the same setup and pulley height."
   },
   "0684": {
-    "title": "Technogym · Treadmill running",
-    "url": "https://www.youtube.com/watch?v=YqQEE-gMOr4",
+    "title": "Treadmill Review Guru · How to run on a treadmill",
+    "url": "https://www.youtube.com/watch?v=G7QjU44eBvA",
     "cues": [
       "Look ahead and stay near the center of the belt.",
       "Relax your shoulders and let your arms swing."
@@ -116,7 +117,7 @@
   },
   "0685": {
     "title": "The Running Channel · Running form",
-    "url": "https://therunningchannel.com/videos/how-to-improve-your-running-form-running-drills-for-improved-cadence-technique/",
+    "url": "https://www.youtube.com/watch?v=2ah--p4t3Gs",
     "cues": [
       "Keep your shoulders and hands relaxed.",
       "Let your steps land comfortably under you."
@@ -124,24 +125,22 @@
     "avoid": "Forcing a particular foot strike or cadence."
   },
   "logged-indoor-walk": {
-    "title": "Walk at Home · Beginner indoor walk",
-    "url": "https://www.youtube.com/watch?v=k_SoCdUlBvM",
+    "title": "",
     "cues": [
       "Look ahead and relax your shoulders.",
       "Use natural steps and swing your arms comfortably."
     ],
     "avoid": "Overstriding to match the instructor’s pace.",
-    "qualifier": "Follow-along example, not a required routine."
+    "qualifier": "No video needed for ordinary indoor walking. The notes below are for walking at your own pace."
   },
   "logged-dance-cardio": {
-    "title": "NHS Fitness Studio · Dance cardio example",
-    "url": "https://www.nhs.uk/live-well/exercise/aerobic-exercises/dance-la-bomba/",
+    "title": "",
     "cues": [
       "Shift your weight before taking the next step.",
       "Use small steps and soft knees while learning."
     ],
     "avoid": "Twisting over a firmly planted foot.",
-    "qualifier": "One example, not a match to a specific dance style."
+    "qualifier": "No video yet: the dance style wasn’t specified."
   },
   "rl-elliptical": {
     "title": "PureGym · Cross trainer demo",
@@ -153,8 +152,8 @@
     "avoid": "Hunching forward into the handles."
   },
   "0602": {
-    "title": "Gym Visual · Lever seated reverse fly",
-    "url": "https://gymvisual.com/videos/5074-lever-seated-reverse-fly.html",
+    "title": "Kaylee Jollota · Reverse pec deck (rear delts)",
+    "url": "https://www.youtube.com/watch?v=jWOwdMdtAfk",
     "cues": [
       "Set the handles near shoulder height with your chest on the pad.",
       "Keep a soft elbow bend as you sweep out and back."
@@ -199,7 +198,7 @@
   },
   "0025": {
     "title": "NASM · Barbell bench press",
-    "url": "https://www.nasm.org/resource-center/exercise-library/barbell-bench-press",
+    "url": "https://www.youtube.com/watch?v=CayG6UYqL8g",
     "cues": [
       "Plant your feet and keep hips and upper back on the bench.",
       "Keep your wrists over your elbows as you lower and press."
@@ -217,7 +216,7 @@
   },
   "0314": {
     "title": "NASM · Incline dumbbell chest press",
-    "url": "https://www.nasm.org/resource-center/exercise-library/two-arm-incline-dumbbell-chest-press",
+    "url": "https://www.youtube.com/watch?v=JKnpHchOWPU",
     "cues": [
       "Keep your feet planted and upper back supported.",
       "Lower beside your upper chest with wrists over elbows."
@@ -225,8 +224,8 @@
     "avoid": "Letting the dumbbells drift behind your elbows."
   },
   "0289": {
-    "title": "Gym Visual · Flat dumbbell bench press",
-    "url": "https://gymvisual.com/videos/1355-dumbbell-bench-press.html",
+    "title": "NASM · Flat dumbbell bench press",
+    "url": "https://www.youtube.com/watch?v=4_QuyfOCI5U",
     "cues": [
       "Plant your feet and keep hips and upper back on the bench.",
       "Lower with forearms near vertical and press evenly."
@@ -243,8 +242,8 @@
     "avoid": "Letting the machine pull your arms far behind you."
   },
   "0406": {
-    "title": "Gym Visual · Dumbbell shrug",
-    "url": "https://gymvisual.com/videos/1370-dumbbell-shrug.html",
+    "title": "StrengthLog · Dumbbell shrug",
+    "url": "https://www.youtube.com/watch?v=sWeYG_I5HA4",
     "cues": [
       "Stand tall with the dumbbells at your sides and arms long.",
       "Lift your shoulders straight up, then lower under control."
@@ -253,8 +252,8 @@
     "qualifier": "Dumbbell example; equipment unconfirmed."
   },
   "0308": {
-    "title": "Gym Visual · Flat-bench dumbbell fly",
-    "url": "https://gymvisual.com/videos/2886-dumbbell-fly.html",
+    "title": "PureGym · Dumbbell chest fly",
+    "url": "https://www.youtube.com/watch?v=Nhvz9EzdJ4U",
     "cues": [
       "Keep a small, steady bend in the elbows.",
       "Bring the dumbbells back above your chest in the same arc."
@@ -263,8 +262,8 @@
     "qualifier": "Tentative match; confirm whether the bench was flat or inclined."
   },
   "0227": {
-    "title": "NASM · Cable crossover",
-    "url": "https://www.nasm.org/resource-center/exercise-library/cable-crossover",
+    "title": "NASM · Standing cable crossover",
+    "url": "https://www.youtube.com/watch?v=XY6JrX1wyxk",
     "cues": [
       "Set a stable stance and keep your torso still.",
       "Sweep the handles together with soft elbows."
@@ -274,7 +273,7 @@
   },
   "personal-1": {
     "title": "PureGym · Bench-supported triceps kickback",
-    "url": "https://www.puregym.com/exercises/arms-and-shoulders/tricep-extension/tricep-kickbacks/",
+    "url": "https://www.youtube.com/watch?v=JPmbMOu4IYw",
     "cues": [
       "Support yourself on the bench and keep your torso still.",
       "Keep the upper arm by your torso and straighten at the elbow."
@@ -283,7 +282,7 @@
   },
   "personal-2": {
     "title": "Muscle & Strength · Seated two-arm kickback",
-    "url": "https://www.muscleandstrength.com/exercises/seated-bent-over-dumbbell-kickback.html",
+    "url": "https://www.youtube.com/watch?v=NbHAsXM_9BM",
     "cues": [
       "Plant your feet and hinge forward at your hips.",
       "Keep upper arms still and straighten both elbows together."
@@ -291,8 +290,8 @@
     "avoid": "Rocking the torso or dropping the elbows."
   },
   "personal-3": {
-    "title": "Muscle & Strength · Overhead rope extension",
-    "url": "https://www.muscleandstrength.com/exercises/overhead-tricep-extension.html",
+    "title": "Muscle & Strength · Overhead rope triceps extension",
+    "url": "https://www.youtube.com/watch?v=NRENeEgaIgA",
     "cues": [
       "Face away from the cable with a stable stance.",
       "Keep upper arms by your head as your elbows move."
@@ -311,8 +310,8 @@
     "qualifier": "Confirm that your bar has the same grip."
   },
   "personal-5": {
-    "title": "Muscle & Strength · Straight-bar cable pushdown",
-    "url": "https://www.muscleandstrength.com/exercises/tricep-extension.html",
+    "title": "Muscle & Strength · Straight-bar triceps pushdown",
+    "url": "https://www.youtube.com/watch?v=mpZ9VRisAyw",
     "cues": [
       "Take an overhand grip with elbows by your sides.",
       "Straighten at the elbows, then let the bar rise slowly."
@@ -321,7 +320,7 @@
   },
   "personal-6": {
     "title": "Muscle & Strength · Incline dumbbell curl",
-    "url": "https://www.muscleandstrength.com/exercises/incline-dumbbell-curl.html",
+    "url": "https://www.youtube.com/watch?v=UeleXjsE-98",
     "cues": [
       "Keep your back against the pad and let arms hang.",
       "Curl both dumbbells with palms up and lower smoothly."
@@ -329,8 +328,8 @@
     "avoid": "Moving elbows forward to finish."
   },
   "0294": {
-    "title": "Gym Visual · Standing dumbbell curl",
-    "url": "https://gymvisual.com/videos/1357-dumbbell-standing-biceps-curl.html",
+    "title": "PureGym · Two-arm dumbbell curl",
+    "url": "https://www.youtube.com/watch?v=MtXdEcW3Eog",
     "cues": [
       "Stand tall with palms up and elbows by your sides.",
       "Curl at the elbows, then lower smoothly."
@@ -374,18 +373,17 @@
     "avoid": "Lifting your arms off the pad or bouncing at the bottom."
   },
   "rl-tibialis-raise": {
-    "title": "Walk With Ease · Seated heel and toe raises",
-    "url": "https://www.youtube.com/watch?v=JegXz_XPgwk",
+    "title": "",
     "cues": [
       "For the toes-up variation, keep your heels on the floor.",
       "Lift your forefeet, then lower slowly."
     ],
     "avoid": "Using the heels-up part as a substitute for the toes-up movement.",
-    "qualifier": "Related seated drill, not your machine. Confirm whether your heels or toes lifted."
+    "qualifier": "No exact machine demo shown. Confirm whether your toes or heels lifted and what machine you used."
   },
   "rl-leg-extension": {
-    "title": "Gym Visual · Seated leg extension",
-    "url": "https://gymvisual.com/videos/8109-lever-seated-leg-extension-version-2.html",
+    "title": "PureGym · Machine leg extension",
+    "url": "https://www.youtube.com/watch?v=4ZDm5EbiFI8",
     "cues": [
       "Align your knees with the machine’s pivot.",
       "Keep your hips on the seat and lower the pad under control."
@@ -393,14 +391,14 @@
     "avoid": "Don’t kick or let the stack drop."
   },
   "rl-leg-curl": {
-    "title": "Gym Visual · Seated leg curl",
-    "url": "https://gymvisual.com/videos/5073-lever-seated-leg-curl.html",
+    "title": "PartnerMD · Seated leg curl",
+    "url": "https://www.youtube.com/watch?v=jq03iefZxjc",
     "cues": [
       "Align your knees with the machine’s pivot.",
       "Hold your hips still and control the return."
     ],
     "avoid": "Don’t lift your hips or jerk through the curl.",
-    "qualifier": "Seated demo. If you used a face-down machine, switch to the lying version.",
+    "qualifier": "Choose the version that matches your machine. The animation and video change together.",
     "alternate": [
       "Lying leg curl · PureGym",
       "https://www.youtube.com/watch?v=QjNFk4F5dAs"
@@ -416,8 +414,8 @@
     "avoid": "Don’t arch your lower back to lift higher."
   },
   "rl-butterfly-stretch": {
-    "title": "NASM · Static butterfly stretch",
-    "url": "https://www.nasm.org/resource-center/exercise-library/static-butterfly-stretch",
+    "title": "NASM · Butterfly stretch",
+    "url": "https://www.youtube.com/watch?v=v4OLkxi5-Q0",
     "cues": [
       "Sit tall and bring the soles of your feet together.",
       "Let your knees fall outward only as far as comfortable."

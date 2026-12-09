@@ -17,7 +17,7 @@
     "name": "Machine leg curl",
     "target": "hamstrings",
     "equipment": "machine",
-    "reference": "The animation shows a seated curl. If your machine has you lie face down, use the lying reference instead.",
+    "reference": "Open the card to choose seated or lying; each has its own animation and video.",
     "links": [
       [
         "Seated demo",
@@ -47,13 +47,7 @@
     "name": "Machine toe raise (tentative)",
     "target": "calves",
     "equipment": "machine",
-    "reference": "Possible tibialis raise. The reference shows a floor variation, not the machine.",
-    "links": [
-      [
-        "Related tibialis-raise demo",
-        "https://gymvisual.com/animated-gifs/20497-sitting-floor-tibialis-raise-male.html"
-      ]
-    ]
+    "reference": "The machine and toe-versus-heel movement need confirmation."
   },
   {
     "id": "rl-butterfly-stretch",
@@ -401,8 +395,6 @@
     "name": "Seated cable rope face pull (tentative)",
     "target": "upper back",
     "equipment": "cable",
-    "gif_url": "videos/0233-ZfyAGhK.gif",
-    "reference": "Related clip: standing rope rear-delt row, not a face-pull demo. Use the seated reference to confirm your movement.",
-    "seatedReference": "https://gymvisual.com/animated-gifs/14132-cable-seated-face-pull-with-rope-male.html"
+    "reference": "Tentative match from the movement description."
   }
 ]
