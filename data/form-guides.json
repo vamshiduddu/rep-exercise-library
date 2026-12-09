@@ -372,6 +372,15 @@
     ],
     "avoid": "Lifting your arms off the pad or bouncing at the bottom."
   },
+  "rl-tibialis-raise": {
+    "title": "MyTraining App · Machine Seated Calf Raise",
+    "url": "https://www.youtube.com/watch?v=_LxQH4o7COk",
+    "cues": [
+      "Rest the thigh pads just above your knees and set the balls of your feet on the platform, with your heels free.",
+      "Keep your forefeet planted as you lift your heels, then lower them slowly."
+    ],
+    "avoid": "Don’t bounce at the bottom or lift your toes off the platform."
+  },
   "rl-leg-extension": {
     "title": "PureGym · Machine leg extension",
     "url": "https://www.youtube.com/watch?v=4ZDm5EbiFI8",

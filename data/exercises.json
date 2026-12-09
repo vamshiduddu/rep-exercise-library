@@ -44,10 +44,10 @@
   },
   {
     "id": "rl-tibialis-raise",
-    "name": "Machine toe raise (tentative)",
+    "name": "Seated Calf Raise (Plate-Loaded)",
     "target": "calves",
-    "equipment": "machine",
-    "reference": "Machine setup unconfirmed. No reference image shown."
+    "equipment": "leverage machine",
+    "gif_url": "videos/0594-bOOdeyc.gif"
   },
   {
     "id": "rl-butterfly-stretch",
