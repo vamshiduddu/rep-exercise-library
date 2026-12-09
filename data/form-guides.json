@@ -372,15 +372,6 @@
     ],
     "avoid": "Lifting your arms off the pad or bouncing at the bottom."
   },
-  "rl-tibialis-raise": {
-    "title": "",
-    "cues": [
-      "For the toes-up variation, keep your heels on the floor.",
-      "Lift your forefeet, then lower slowly."
-    ],
-    "avoid": "Using the heels-up part as a substitute for the toes-up movement.",
-    "qualifier": "No exact machine demo shown. Confirm whether your toes or heels lifted and what machine you used."
-  },
   "rl-leg-extension": {
     "title": "PureGym · Machine leg extension",
     "url": "https://www.youtube.com/watch?v=4ZDm5EbiFI8",
