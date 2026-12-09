@@ -28,3 +28,4 @@
 .formPanel .formAvoid{color:#f5cbb1;margin:0}
 .formVideo{display:block;width:100%;aspect-ratio:16/9;background:#0a0908;border:0;border-radius:8px;margin-top:11px}
 @media(max-width:540px){.inlineCredit{right:6px;top:28px;font-size:8px}.formPanel{padding:11px}.formCues,.formAvoid{font-size:14px}}
+.poseThumb{height:146px;width:auto;max-width:100%;object-fit:contain}.poseCaption{margin:0;padding:8px 12px;color:var(--muted);background:#1e1916;font-size:13px}.referenceTag{pointer-events:none}@media(max-width:540px){.poseThumb{height:114px}}
