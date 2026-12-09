@@ -9,3 +9,5 @@
 @media(max-width:340px){.cards{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .previewWrap{border:0;background:transparent;width:100%;height:100%;padding:0}.previewWrap:focus-visible{outline-offset:-4px}.cardMeta span{padding-left:6px}
+
+.cardArt{width:112px;max-width:62%;height:auto;color:var(--glyph);z-index:0;filter:drop-shadow(3px 4px 1px #0008)}
