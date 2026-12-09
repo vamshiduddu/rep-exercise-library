@@ -9,14 +9,15 @@
         "Leg extension demo",
         "https://gymvisual.com/animated-gifs/2082-lever-leg-extension.html"
       ]
-    ]
+    ],
+    "gif_url": "videos/0585-my33uHU.gif"
   },
   {
     "id": "rl-leg-curl",
     "name": "Machine leg curl",
     "target": "hamstrings",
     "equipment": "machine",
-    "reference": "Seated or lying setup is not confirmed.",
+    "reference": "The animation shows a seated curl. If your machine has you lie face down, use the lying reference instead.",
     "links": [
       [
         "Seated demo",
@@ -26,7 +27,8 @@
         "Lying demo",
         "https://gymvisual.com/animated-gifs/2083-lever-lying-leg-curl.html"
       ]
-    ]
+    ],
+    "gif_url": "videos/0599-Zg3XY7P.gif"
   },
   {
     "id": "rl-db-hip-thrust",
@@ -63,7 +65,8 @@
         "Butterfly stretch guide",
         "https://www.acefitness.org/resources/everyone/exercise-library/216/seated-butterfly-stretch/"
       ]
-    ]
+    ],
+    "gif_url": "videos/1494-bWlZvXh.gif"
   },
   {
     "id": "rl-elliptical",
@@ -75,7 +78,8 @@
         "Elliptical demo",
         "https://gymvisual.com/animated-gifs/4762-elliptical-machine-walk.html"
       ]
-    ]
+    ],
+    "gif_url": "videos/2141-rjtuP6X.gif"
   },
   {
     "id": "personal-0",
