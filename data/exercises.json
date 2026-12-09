@@ -1,0 +1,404 @@
+[
+  {
+    "id": "rl-leg-extension",
+    "name": "Machine leg extension",
+    "target": "quads",
+    "equipment": "machine",
+    "links": [
+      [
+        "Leg extension demo",
+        "https://gymvisual.com/animated-gifs/2082-lever-leg-extension.html"
+      ]
+    ]
+  },
+  {
+    "id": "rl-leg-curl",
+    "name": "Machine leg curl",
+    "target": "hamstrings",
+    "equipment": "machine",
+    "reference": "Seated or lying setup is not confirmed.",
+    "links": [
+      [
+        "Seated demo",
+        "https://gymvisual.com/animated-gifs/2096-lever-seated-leg-curl.html"
+      ],
+      [
+        "Lying demo",
+        "https://gymvisual.com/animated-gifs/2083-lever-lying-leg-curl.html"
+      ]
+    ]
+  },
+  {
+    "id": "rl-db-hip-thrust",
+    "name": "Dumbbell hip thrust",
+    "target": "glutes",
+    "equipment": "dumbbell",
+    "links": [
+      [
+        "Hip thrust demo",
+        "https://gymvisual.com/animated-gifs/10927-dumbbell-hip-thrust.html"
+      ]
+    ]
+  },
+  {
+    "id": "rl-tibialis-raise",
+    "name": "Machine toe raise (tentative)",
+    "target": "calves",
+    "equipment": "machine",
+    "reference": "Possible tibialis raise. The reference shows a floor variation, not the machine.",
+    "links": [
+      [
+        "Related tibialis-raise demo",
+        "https://gymvisual.com/animated-gifs/20497-sitting-floor-tibialis-raise-male.html"
+      ]
+    ]
+  },
+  {
+    "id": "rl-butterfly-stretch",
+    "name": "Butterfly stretch",
+    "target": "adductors",
+    "equipment": "body weight",
+    "links": [
+      [
+        "Butterfly stretch guide",
+        "https://www.acefitness.org/resources/everyone/exercise-library/216/seated-butterfly-stretch/"
+      ]
+    ]
+  },
+  {
+    "id": "rl-elliptical",
+    "name": "Elliptical",
+    "target": "cardiovascular system",
+    "equipment": "machine",
+    "links": [
+      [
+        "Elliptical demo",
+        "https://gymvisual.com/animated-gifs/4762-elliptical-machine-walk.html"
+      ]
+    ]
+  },
+  {
+    "id": "personal-0",
+    "name": "Bent-over barbell row",
+    "target": "back",
+    "equipment": "barbell",
+    "query": "barbell bent over row",
+    "gif_url": "videos/0027-eZyBC3j.gif"
+  },
+  {
+    "id": "personal-1",
+    "name": "Single-arm dumbbell triceps kickback",
+    "target": "triceps",
+    "equipment": "dumbbell",
+    "query": "dumbbell kickback",
+    "gif_url": "videos/0333-W6PxUkg.gif"
+  },
+  {
+    "id": "personal-2",
+    "name": "Seated double-arm dumbbell triceps kickback",
+    "target": "triceps",
+    "equipment": "dumbbell",
+    "query": "dumbbell seated kickback",
+    "gif_url": "videos/0394-en550rk.gif"
+  },
+  {
+    "id": "personal-3",
+    "name": "Overhead cable rope triceps extension",
+    "target": "triceps",
+    "equipment": "cable",
+    "query": "cable overhead triceps extension",
+    "gif_url": "videos/0194-2IxROQ1.gif"
+  },
+  {
+    "id": "personal-4",
+    "name": "Neutral-grip barbell hammer curl (confirm with trainer)",
+    "target": "biceps",
+    "equipment": "barbell",
+    "query": "barbell hammer curl",
+    "gif_url": "videos/0636-o1ntciW.gif"
+  },
+  {
+    "id": "personal-5",
+    "name": "Straight-bar cable triceps pushdown",
+    "target": "triceps",
+    "equipment": "cable",
+    "query": "cable pushdown",
+    "gif_url": "videos/0201-3ZflifB.gif"
+  },
+  {
+    "id": "personal-6",
+    "name": "Incline dumbbell biceps curl",
+    "target": "biceps",
+    "equipment": "dumbbell",
+    "query": "dumbbell incline curl",
+    "gif_url": "videos/0318-ae9UoXQ.gif"
+  },
+  {
+    "id": "0602",
+    "name": "Seated reverse fly",
+    "target": "delts",
+    "equipment": "leverage machine",
+    "gif_url": "videos/0602-myfUsKf.gif",
+    "catalogId": "0602",
+    "query": "seated reverse fly"
+  },
+  {
+    "id": "0334",
+    "name": "Dumbbell lateral raise",
+    "target": "delts",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0334-DsgkuIt.gif",
+    "catalogId": "0334",
+    "query": "dumbbell lateral raise"
+  },
+  {
+    "id": "0405",
+    "name": "Seated dumbbell shoulder press",
+    "target": "delts",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0405-znQUdHY.gif",
+    "catalogId": "0405",
+    "query": "dumbbell seated shoulder press"
+  },
+  {
+    "id": "0310",
+    "name": "Dumbbell front raise",
+    "target": "delts",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0310-3eGE2JC.gif",
+    "catalogId": "0310",
+    "query": "dumbbell front raise"
+  },
+  {
+    "id": "0041",
+    "name": "Barbell front raise",
+    "target": "delts",
+    "equipment": "barbell",
+    "gif_url": "videos/0041-b2Uoz54.gif",
+    "catalogId": "0041",
+    "query": "barbell front raise"
+  },
+  {
+    "id": "0294",
+    "name": "Dumbbell biceps curl",
+    "target": "biceps",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0294-NbVPDMW.gif",
+    "catalogId": "0294"
+  },
+  {
+    "id": "0285",
+    "name": "Alternating dumbbell curl",
+    "target": "biceps",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0285-BU15nH4.gif",
+    "catalogId": "0285"
+  },
+  {
+    "id": "0313",
+    "name": "Dumbbell hammer curl",
+    "target": "biceps",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0313-slDvUAU.gif",
+    "catalogId": "0313"
+  },
+  {
+    "id": "0868",
+    "name": "Cable biceps curl",
+    "target": "biceps",
+    "equipment": "cable",
+    "gif_url": "videos/0868-G08RZcQ.gif",
+    "catalogId": "0868"
+  },
+  {
+    "id": "0070",
+    "name": "Barbell preacher curl",
+    "target": "biceps",
+    "equipment": "barbell",
+    "gif_url": "videos/0070-qOgPVf6.gif",
+    "catalogId": "0070"
+  },
+  {
+    "id": "0025",
+    "name": "Barbell bench press",
+    "target": "pectorals",
+    "equipment": "barbell",
+    "gif_url": "videos/0025-EIeI8Vf.gif",
+    "catalogId": "0025"
+  },
+  {
+    "id": "0047",
+    "name": "Incline barbell bench press",
+    "target": "pectorals",
+    "equipment": "barbell",
+    "gif_url": "videos/0047-3TZduzM.gif",
+    "catalogId": "0047"
+  },
+  {
+    "id": "0314",
+    "name": "Incline dumbbell bench press",
+    "target": "pectorals",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0314-ns0SIbU.gif",
+    "catalogId": "0314"
+  },
+  {
+    "id": "0289",
+    "name": "Flat dumbbell bench press",
+    "target": "pectorals",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0289-SpYC0Kp.gif",
+    "catalogId": "0289"
+  },
+  {
+    "id": "0596",
+    "name": "Pec deck fly (seated chest fly)",
+    "target": "pectorals",
+    "equipment": "leverage machine",
+    "gif_url": "videos/0596-v3xmPAR.gif",
+    "catalogId": "0596"
+  },
+  {
+    "id": "0198",
+    "name": "Lat pulldown",
+    "target": "lats",
+    "equipment": "cable",
+    "gif_url": "videos/0198-RVwzP10.gif",
+    "catalogId": "0198",
+    "reference": "Standard cable reference; the log does not specify the handle."
+  },
+  {
+    "id": "0150",
+    "name": "Wide-grip lat pulldown",
+    "target": "lats",
+    "equipment": "cable",
+    "gif_url": "videos/0150-eYnzaCm.gif",
+    "catalogId": "0150"
+  },
+  {
+    "id": "0292",
+    "name": "Single-arm dumbbell row",
+    "target": "upper back",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0292-C0MA9bC.gif",
+    "catalogId": "0292"
+  },
+  {
+    "id": "0180",
+    "name": "Low seated cable row",
+    "target": "upper back",
+    "equipment": "cable",
+    "gif_url": "videos/0180-hvV79Si.gif",
+    "catalogId": "0180"
+  },
+  {
+    "id": "0239",
+    "name": "Straight-back seated cable row",
+    "target": "upper back",
+    "equipment": "cable",
+    "gif_url": "videos/0239-Tq6gbK6.gif",
+    "catalogId": "0239"
+  },
+  {
+    "id": "3200",
+    "name": "T-bar row (landmine / V-bar)",
+    "target": "upper back",
+    "equipment": "barbell",
+    "gif_url": "videos/3200-LuBEORI.gif",
+    "catalogId": "3200",
+    "reference": "Landmine / lever bent-over V-bar reference; your gym’s setup may differ."
+  },
+  {
+    "id": "0238",
+    "name": "Standing cable lat pushdown",
+    "target": "lats",
+    "equipment": "cable",
+    "gif_url": "videos/0238-x69MAlq.gif",
+    "catalogId": "0238"
+  },
+  {
+    "id": "0406",
+    "name": "Shrug",
+    "target": "traps",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0406-NJzBsGJ.gif",
+    "catalogId": "0406",
+    "reference": "Dumbbell reference; equipment was not specified in the log."
+  },
+  {
+    "id": "3666",
+    "name": "Treadmill walking",
+    "target": "cardiovascular system",
+    "equipment": "leverage machine",
+    "gif_url": "videos/3666-rjiM4L3.gif",
+    "catalogId": "3666",
+    "reference": "Original animation shows the incline version."
+  },
+  {
+    "id": "0684",
+    "name": "Treadmill jogging / running",
+    "target": "cardiovascular system",
+    "equipment": "body weight",
+    "gif_url": "videos/0684-y5p0H8a.gif",
+    "catalogId": "0684",
+    "reference": "Treadmill running reference."
+  },
+  {
+    "id": "0685",
+    "name": "Jogging / running",
+    "target": "cardiovascular system",
+    "equipment": "body weight",
+    "gif_url": "videos/0685-oLrKqDH.gif",
+    "catalogId": "0685",
+    "reference": "General running reference."
+  },
+  {
+    "id": "logged-indoor-walk",
+    "name": "Indoor / home walking",
+    "target": "cardiovascular system",
+    "equipment": "none",
+    "reference": "No exact walking animation in the dataset."
+  },
+  {
+    "id": "logged-dance-cardio",
+    "name": "Dance cardio",
+    "target": "cardiovascular system",
+    "equipment": "none",
+    "reference": "Dance style was not specified; no animation assigned."
+  },
+  {
+    "id": "0308",
+    "name": "Flat bench dumbbell fly (tentative)",
+    "target": "pectorals",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0308-yz9nUhF.gif",
+    "catalogId": "0308",
+    "reference": "Possible match for the second chest exercise. Confirm the bench angle and movement."
+  },
+  {
+    "id": "0227",
+    "name": "Cable crossover fly",
+    "target": "pectorals",
+    "equipment": "cable",
+    "gif_url": "videos/0227-Pr9Rhf4.gif",
+    "catalogId": "0227",
+    "reference": "Standing cable fly reference; pulley height was not specified."
+  },
+  {
+    "id": "0017",
+    "name": "Machine-assisted pull-up",
+    "target": "lats",
+    "equipment": "leverage machine",
+    "gif_url": "videos/0017-kiJ4Z2K.gif",
+    "catalogId": "0017"
+  },
+  {
+    "id": "seated-rope-face-pull",
+    "name": "Seated cable rope face pull (tentative)",
+    "target": "upper back",
+    "equipment": "cable",
+    "gif_url": "videos/0233-ZfyAGhK.gif",
+    "reference": "Related clip: standing rope rear-delt row, not a face-pull demo. Use the seated reference to confirm your movement.",
+    "seatedReference": "https://gymvisual.com/animated-gifs/14132-cable-seated-face-pull-with-rope-male.html"
+  }
+]

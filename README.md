@@ -1,9 +1,15 @@
 # Rep Library
 
-A static exercise reference with search, muscle-group filters, and a zoomable animation viewer.
+A mobile-first visual exercise library, built with the Next.js App Router and TypeScript. Training is live; Diet has a separate placeholder route and does not collect data.
 
-Open `index.html` in a browser or serve the directory with `python3 -m http.server 8000`. Vercel serves the repository root using `vercel.json`.
+```sh
+npm ci
+npm run dev
+npm run build
+```
 
-Browser-entered notes and saved exercises stay in that browser. No personal workout logs or credentials are included.
+The site statically exports to `out/` for the existing Vercel deployment. The public HTML contains generic movement references, not personal workout logs. Favorites and per-movement notes stay in the browser, using the same `repSaved` and `repNotes` keys as the previous version.
 
-Exercise metadata comes from [exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) (MIT). Original visuals are linked from the upstream source and remain © [Gym Visual](https://gymvisual.com/); this repository does not include or relicense the image files.
+## Attribution and launch notes
+
+Exercise metadata from [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset). Existing inline animations are credited to [Gym Visual](https://gymvisual.com/); they are not covered by the dataset's MIT license. [Upstream media notice](https://github.com/hasaneyldrm/exercises-dataset/blob/main/NOTICE.md). Confirm website media rights or substitute cleared media **before marketing the product**. New references are linked to their source, not copied here. Do not publish private logs or nutrition data in this public repository.

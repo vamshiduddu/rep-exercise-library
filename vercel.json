@@ -1,1 +1,1 @@
-{"outputDirectory":"."}
+{"framework":"nextjs","buildCommand":"npm run build","outputDirectory":"out","trailingSlash":true}

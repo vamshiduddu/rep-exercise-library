@@ -1,0 +1,25 @@
+{
+  "name": "rep-library",
+  "version": "1.0.0",
+  "description": "A mobile-first visual exercise library, built with the Next.js App Router and TypeScript. Training is live; Diet has a separate placeholder route and does not collect data.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true,
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
