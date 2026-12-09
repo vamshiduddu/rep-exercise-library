@@ -8,7 +8,7 @@ npm run dev
 npm run build
 ```
 
-The site statically exports to `out/` for the existing Vercel deployment. The public HTML contains generic movement references, not personal workout logs. Favorites and per-movement notes stay in the browser, using the same `repSaved` and `repNotes` keys as the previous version.
+The Next.js app prerenders the public training and Diet pages and deploys through the existing GitHub–Vercel project. The public HTML contains generic movement references, not personal workout logs. Favorites and per-movement notes stay in the browser, using the same `repSaved` and `repNotes` keys as the previous version.
 
 ## Attribution and launch notes
 
