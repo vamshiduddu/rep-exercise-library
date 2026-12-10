@@ -2,9 +2,10 @@ import type { MealSlot, Unit } from './diet-data';
 
 export type GuideGroup = 'Breakfast' | 'Main meals' | 'Salads';
 export type GuideIngredient = { name: string; unit?: Unit };
-export type GuideMeal = {
-  id: string; name: string; telugu?: string; group: GuideGroup; slot: MealSlot;
-  time: string; label: string; summary: string; ingredients: GuideIngredient[]; logIngredients?: GuideIngredient[];
+export type MealStarter = { name:string; slot:MealSlot; ingredients:GuideIngredient[]; logIngredients?:GuideIngredient[] };
+export type GuideMeal = MealStarter & {
+  id: string; telugu?: string; group: GuideGroup;
+  time: string; label: string; summary: string;
   steps: string[]; tip: string; color: 'green' | 'gold' | 'red' | 'violet';
 };
 export const guideMeals: GuideMeal[] = [

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { amountText, basis, dayKey, DIARY_KEY, EMPTY_DIARY, mealSlots, nutrition, parseDiary, shiftDay, units, validDate, type Diary, type Ingredient, type Meal, type MealSlot, type Template, type Unit } from './diet-data';
 
-import type { GuideMeal } from './meal-guide-data';
+import type { MealStarter } from './meal-guide-data';
 
 type DraftLine = { id: string; name: string; amount: string; unit: Unit; kcal: string; protein: string };
 type Draft = { name: string; slot: MealSlot; ingredients: DraftLine[]; editId?: string };
@@ -15,7 +15,7 @@ const toDraft = (meal: Template | Meal, editId?: string): Draft => ({
   name:meal.name, slot:meal.slot, editId,
   ingredients:meal.ingredients.map(i=>({ id:i.id, name:i.name, unit:i.unit, amount:String(i.amount), kcal:i.kcal?.toString() ?? '', protein:i.protein?.toString() ?? '' })),
 });
-function guideDraft(meal: GuideMeal):Draft {
+function starterDraft(meal: MealStarter):Draft {
   return {
     name:meal.name, slot:meal.slot,
     ingredients:(meal.logIngredients??meal.ingredients).map(i=>({...blankLine(),name:i.name,unit:i.unit??'g'})),
@@ -63,7 +63,7 @@ function MealCard({ meal, onEdit, onRemove }: { meal:Meal; onEdit:()=>void; onRe
   </article>;
 }
 
-export function DietDiary({starter}:{starter?:{key:string;meal:GuideMeal}|null}) {
+export function DietDiary({starter}:{starter?:{key:string;meal:MealStarter}|null}) {
   const [diary,setDiary]=useState<Diary>(EMPTY_DIARY), [day,setDay]=useState(''), [today,setToday]=useState('');
   const [draft,setDraft]=useState<Draft|null>(null), [status,setStatus]=useState(''), [saveError,setSaveError]=useState('');
   const [removed,setRemoved]=useState<Meal|null>(null);
@@ -78,7 +78,7 @@ export function DietDiary({starter}:{starter?:{key:string;meal:GuideMeal}|null})
   useEffect(()=>{
     if(!incoming||draft)return;
     setHandledStarter(incoming.key);
-    setDraft(guideDraft(incoming.meal));
+    setDraft(starterDraft(incoming.meal));
     setStatus('');
     requestAnimationFrame(()=>composer.current?.scrollIntoView({block:'nearest',behavior:'instant'}));
   },[draft,incoming]);
@@ -138,7 +138,7 @@ export function DietDiary({starter}:{starter?:{key:string;meal:GuideMeal}|null})
     </div>
     {incoming&&draft?<div className="dietStarterPrompt">
       <p>You already have a meal open. Replace it with “{incoming.meal.name}”?</p>
-      <button className="dietAction" onClick={()=>{setHandledStarter(incoming.key);begin(guideDraft(incoming.meal));}}>Use guide meal</button>
+      <button className="dietAction" onClick={()=>{setHandledStarter(incoming.key);begin(starterDraft(incoming.meal));}}>Use new entry</button>
       <button className="dietOutline" onClick={()=>setHandledStarter(incoming.key)}>Keep current meal</button>
     </div>:null}
     <div className="dietStats" aria-label="Day totals">

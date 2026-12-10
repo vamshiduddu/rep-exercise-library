@@ -1,0 +1,29 @@
+
+.dietMode{display:flex;flex-wrap:wrap;width:fit-content}
+.quickSnacks{padding:13px 0 42px}
+.snackHero{padding:clamp(22px,5.2vw,49px);border-radius:22px;border:1px solid #694933;background:radial-gradient(ellipse at 88% 30%,#573926,#2e2118 69%);position:relative;overflow:hidden}
+.snackHero::after{content:"";position:absolute;right:-55px;bottom:-98px;width:260px;aspect-ratio:1;border-radius:50%;border:1px solid #b6835e6b;box-shadow:0 0 0 22px #ad69491f,0 0 0 44px #ad694918;pointer-events:none}
+.snackHero > *{position:relative;z-index:1}
+.snackHero h1{margin:0;font-size:clamp(44px,7vw,76px);line-height:.98;letter-spacing:-.077em}
+.snackHero em{font-style:normal;color:var(--accent)}
+.snackHero p:last-child{margin:12px 0 0;max-width:46ch;color:#e3cabb}
+.snackTop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:19px 0 13px}
+.snackTop p{color:#cbb9a9;font-size:13px;margin:0}
+.snackGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.snackCard{--snack-color:#dfb67a;padding:15px;border:1px solid #4a392d;border-radius:15px;background:#211a15;min-width:0}
+.snackColor-green{--snack-color:#c5d18d}.snackColor-gold{--snack-color:#edbf86}.snackColor-red{--snack-color:#eca38c}.snackColor-violet{--snack-color:#d9b9ee}
+.snackCard header{display:flex;align-items:center;gap:9px}
+.snackIcon{width:44px;height:44px;flex:none;color:var(--snack-color)}
+.snackTag{font-size:10px;font-weight:800;letter-spacing:.055em;margin:0 0 3px;color:var(--snack-color)}
+.snackCard h2{font-size:19px;line-height:1.13;margin:0;letter-spacing:-.027em}
+.snackSummary,.snackTip{color:#d5bfae;font-size:14px;margin:11px 0 0}
+.snackTip{color:#edd2bd;font-size:12px;border-left:2px solid var(--snack-color);padding-left:8px}
+.snackActions{margin-top:13px}
+.snackStores{margin-top:8px}
+.snackStores summary{color:var(--accent);font-weight:700;font-size:13px;cursor:pointer;padding:6px 0}
+.snackStores ul{padding:0;margin:2px 0 0;list-style:none;display:grid;gap:4px}
+.snackStores a{display:flex;align-items:baseline;gap:6px;color:#f2e4d6;font-size:12px;overflow-wrap:anywhere}
+.snackStores a span{font-size:10px;color:#f0b98e;font-weight:750;text-transform:uppercase;white-space:nowrap}
+@media(max-width:880px){.snackGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:510px){.snackGrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:350px){.dietMode button{padding:7px 6px;font-size:12px}}
