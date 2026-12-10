@@ -1,7 +1,7 @@
 {
   "name": "rep-library",
   "version": "1.0.0",
-  "description": "A mobile-first visual exercise library, built with the Next.js App Router and TypeScript. Training is live; Diet has a separate placeholder route and does not collect data.",
+  "description": "A mobile-first exercise library with on-device strength routines and food diary, built with the Next.js App Router and TypeScript.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

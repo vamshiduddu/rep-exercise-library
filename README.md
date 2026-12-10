@@ -1,6 +1,6 @@
 # Rep Library
 
-A mobile-first visual exercise library, built with the Next.js App Router and TypeScript. Training is live; Diet has a separate placeholder route and does not collect data.
+A mobile-first training and food diary, built with the Next.js App Router and TypeScript. Training identifies exercises and shows demos and muscle maps. Routines saves reusable strength workouts and session history. Diet logs meals and scales nutrition from the label values you enter.
 
 ```sh
 npm ci
@@ -8,7 +8,7 @@ npm run dev
 npm run build
 ```
 
-The Next.js app prerenders the public training and Diet pages and deploys through the existing GitHub–Vercel project. The public HTML contains generic movement references, not personal workout logs. Favorites and per-movement notes stay in the browser, using the same `repSaved` and `repNotes` keys as the previous version.
+The public Next.js routes deploy through the existing GitHub–Vercel project. Favorites, exercise notes, routines, workout history, food logs, and repeat meals stay in the browser. There is no account, backend, cross-device sync, or public personal sample data. The Training route preserves the existing `repSaved` and `repNotes` keys.
 
 ## Attribution and launch notes
 

@@ -1,0 +1,66 @@
+
+.dietShell{padding-top:clamp(22px,4.8vw,55px);padding-bottom:44px;--diet-line:#49392f;--diet-card:#1c1815;--diet-muted:#c9b7a9;--diet-ink:#fff3e8}
+.dietHero{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;background:radial-gradient(ellipse at 94% 17%,#5b3826 0%,#2c2019 48%,#211915 85%);border:1px solid #664631;border-radius:24px;padding:clamp(22px,4.4vw,52px);position:relative;overflow:hidden}
+.dietHero::after{content:"";position:absolute;right:8%;bottom:-110px;width:265px;height:265px;border:1px solid #ad69495c;border-radius:50%;box-shadow:0 0 0 26px #ad694918,0 0 0 51px #ad694912;pointer-events:none}
+.dietHero>div,.dietDevice{position:relative;z-index:1}
+.dietShell h1{font-size:clamp(48px,7.5vw,88px);font-weight:820;letter-spacing:-.085em;line-height:.96;margin:0}
+.dietShell h1 em{font-style:normal;color:var(--accent)}
+.dietHero p:last-child{color:var(--diet-muted);max-width:430px;margin:14px 0 0}
+.dietDevice{background:#201712;border:1px solid #7b523c;color:#ffc8a7;padding:6px 10px;border-radius:999px;font-size:10px;letter-spacing:.105em;font-weight:800;white-space:nowrap}
+.dietToolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:11px;margin:24px 0 12px}
+.dietDate{display:flex;gap:6px;align-items:center}
+.dietDate label{display:grid;gap:0;min-width:120px}
+.dietDate label span{font-size:12px;color:var(--diet-muted);font-weight:650}
+.dietShell input,.dietShell select{width:100%;min-width:0;height:43px;border:1px solid #594638;border-radius:9px;background:#181412;color:var(--diet-ink);padding:7px 9px;font-size:16px;color-scheme:dark}
+.dietDate input{width:134px;height:37px;padding:2px 4px}
+.dietShell select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.dietAction,.dietOutline,.dietIcon,.dietText{border-radius:9px;font-size:14px;font-weight:750;min-height:40px}
+.dietAction,.dietOutline{padding:8px 14px}
+.dietAction{background:#ffad7b;color:#271910;border:1px solid #ffad7b}
+.dietAction:hover{background:#ffc5a2}
+.dietOutline,.dietIcon{background:#261e18;color:var(--diet-ink);border:1px solid #6e4b35}
+.dietOutline:hover,.dietIcon:hover{background:#3b2b20}
+.dietIcon{min-width:40px;padding:3px 6px;font-size:20px;line-height:1}
+.dietText{background:none;border:0;color:var(--accent);padding:4px 6px}
+.dietText:hover{text-decoration:underline}
+.dietText.danger{color:#e5b9a9;min-height:36px;font-size:12px}
+.dietStats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.dietStats>div{padding:12px clamp(8px,2.6vw,22px);border:1px solid var(--diet-line);border-radius:13px;background:#221b16;min-width:0}
+.dietStats p{margin:0;color:var(--diet-muted);font-size:12px;font-weight:650;line-height:1.25}
+.dietStats strong{color:var(--diet-ink);font-size:clamp(20px,4.2vw,40px);line-height:1.22;word-break:break-word;letter-spacing:-.04em}
+.dietStats span{color:var(--diet-muted);font-size:12px}
+.dietStatus{color:#ffc5a2;font-size:14px;min-height:26px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dietWarning{color:#ffdbb3;background:#463020;border-radius:8px;padding:8px 11px;font-size:14px}
+.dietGrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:16px;align-items:start}
+.diaryCard{border:1px solid var(--diet-line);border-radius:18px;background:var(--diet-card);padding:clamp(14px,2.9vw,25px);min-width:0}
+.dietSectionHeading h2{font-size:clamp(23px,3.5vw,33px);line-height:1.15;letter-spacing:-.045em;margin:0}
+.dietSectionHeading .eyebrow{margin:0 0 4px}
+.dietSplit,.dietSlotHead,.dietMealHeader{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dietSlot{padding:9px 0;border-top:1px solid #3d3028;margin-top:11px}
+.dietSlot h3,.dietMeal h4{margin:0;overflow-wrap:anywhere}
+.dietSlot h3{font-size:17px}
+.dietShell .dietEmpty,.dietShell .dietHelp,.dietPrivacy{font-size:13px;color:var(--diet-muted);margin:8px 0}
+.dietMeal{padding:10px 10px 4px;background:#25201a;border:1px solid #46372d;border-radius:10px;margin:6px 0}
+.dietMealHeader p,.dietSaved li p{color:var(--diet-muted);font-size:12px;margin:2px 0}
+.dietMeal ul{list-style:none;margin:7px 0 0;padding:0;font-size:13px}
+.dietMeal li{display:flex;justify-content:space-between;gap:10px;padding:2px 0;border-top:1px solid #41342a}
+.dietMeal li span:first-child{overflow-wrap:anywhere}
+.dietMeal li span:last-child{flex-shrink:0;color:var(--diet-muted)}
+.dietSide{display:grid;gap:15px}
+.dietComposer form{display:grid;gap:10px;margin-top:13px}
+.dietFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dietMealFields{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
+.dietComposer label{min-width:0;display:grid;align-content:end;gap:3px;color:var(--diet-ink);font-size:12px;font-weight:700}
+.dietComposer label span{color:var(--diet-muted);font-weight:400}
+.dietIngredient{border:1px solid #523c2e;border-radius:10px;display:grid;gap:8px;margin:0;padding:9px;min-width:0}
+.dietIngredient legend{color:#ffc3a0;font-size:12px;padding:0 5px;font-weight:750}
+.dietIngredientTop{display:flex;align-items:end;gap:6px}.dietIngredientTop label{flex:1}
+.dietComposer .dietHelp{margin:0}
+.dietButtons{display:flex;gap:8px;flex-wrap:wrap;margin-top:5px}
+.dietPreview{color:#ffc3a0;font-size:13px;margin:0}
+.dietSaved ul{padding:0;margin:8px 0 0;list-style:none}
+.dietSaved li{display:flex;gap:7px;align-items:center;padding:7px 0;border-top:1px solid #44362c}
+.dietSaved li>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.dietPrivacy{margin-top:18px}
+@media(max-width:700px){.dietGrid{grid-template-columns:minmax(0,1fr)}.dietSide:has(.dietComposer){grid-row:1}.dietShell .dietDevice{display:none}}
+@media(max-width:420px){.dietHero{border-radius:18px}.dietShell .dietStats{gap:5px}.dietStats p{font-size:11px}.dietAction,.dietOutline{padding:8px 10px}.dietDate{gap:3px}.dietDate label{min-width:0}.dietDate input{width:119px}.dietDate .dietIcon{min-width:35px}}
