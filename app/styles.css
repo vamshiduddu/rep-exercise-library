@@ -29,3 +29,26 @@
 .formVideo{display:block;width:100%;aspect-ratio:16/9;background:#0a0908;border:0;border-radius:8px;margin-top:11px}
 @media(max-width:540px){.inlineCredit{right:6px;top:28px;font-size:8px}.formPanel{padding:11px}.formCues,.formAvoid{font-size:14px}}
 .poseThumb{height:146px;width:auto;max-width:100%;object-fit:contain}.poseCaption{margin:0;padding:8px 12px;color:var(--muted);background:#1e1916;font-size:13px}.referenceTag{pointer-events:none}@media(max-width:540px){.poseThumb{height:114px}}
+
+/* Reusable front/back anatomy, scoped to the exercise viewer. */
+.musclePanel{--map-primary:#ffad7b;--map-secondary:#dfc49f;display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,1.15fr);gap:20px;align-items:center;margin:0 0 20px;padding:18px;border:1px solid #433831;border-radius:18px;background:radial-gradient(ellipse at 75% 40%,#332720 0%,#211b17 55%,#1d1916 100%)}
+.musclePanel:has(.muscleSummary){display:block}
+.muscleIntro .muscleKicker{margin:0 0 3px;color:var(--accent);font-size:10px;font-weight:850;letter-spacing:.16em}
+.muscleIntro h3{margin:0;color:var(--ink);font-size:clamp(19px,3vw,25px);letter-spacing:-.035em;line-height:1.18}
+.muscleIntro .muscleSummary{margin:8px 0 0;color:var(--muted);font-size:14px}
+.muscleLegend{display:grid;gap:10px;margin:14px 0 0}
+.muscleKey dt{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.055em}
+.muscleKey dd{margin:3px 0 0;font-size:14px;color:var(--ink);font-weight:650}
+.muscleSwatch{display:inline-block;width:11px;height:11px;border-radius:3px;background:var(--map-primary)}
+.muscleSwatch.tone-secondary{background:var(--map-secondary);border:1px dashed #3e2c1c}
+.muscleFigures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;justify-items:center}
+.muscleFigure{margin:0;width:100%;max-width:116px;text-align:center}
+.muscleFigure svg{display:block;width:100%;max-height:235px;margin:auto;overflow:visible}
+.muscleFigure figcaption{margin-top:6px;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.muscleOutline{fill:#312d29;stroke:#5d534c;stroke-width:.7;stroke-linejoin:round}
+.muscleRegion{fill:#514942;stroke:#2a241f;stroke-width:.9;stroke-linejoin:round}
+.muscleRegion.tone-primary{fill:var(--map-primary);stroke:#ffdcc3}
+.muscleRegion.tone-secondary{fill:var(--map-secondary);stroke:#604831;stroke-dasharray:2.2 1.1}
+.muscleDetail{fill:none;stroke:#75675f;stroke-width:1;stroke-linecap:round}
+@media(max-width:430px){.musclePanel{grid-template-columns:1fr;gap:15px;padding:14px}.muscleLegend{grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:8px}.muscleFigure{max-width:92px}.muscleFigure svg{max-height:184px}}
+@media(forced-colors:active){.muscleRegion.tone-primary{fill:Highlight;stroke:HighlightText}.muscleRegion.tone-secondary{fill:CanvasText;stroke:Canvas}.muscleSwatch{forced-color-adjust:none}}

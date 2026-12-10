@@ -4,9 +4,10 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import type {PointerEvent} from 'react';
 import starter from '../data/exercises.json';
 import guides from '../data/form-guides.json';
+import { MuscleMap } from './muscle-map';
 
 const upstream='https://github.com/hasaneyldrm/exercises-dataset', raw='https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/';
-type Move={id:string;name:string;target:string;equipment:string;gif_url?:string;reference?:string;seatedReference?:string;links?:string[][];instructions?:{en?:string}};
+type Move={id:string;name:string;target:string;equipment:string;secondaryMuscles?:unknown;secondary_muscles?:unknown;gif_url?:string;reference?:string;seatedReference?:string;links?:string[][];instructions?:{en?:string}};
 type Guide={title:string;url?:string;cues:string[];avoid:string;qualifier?:string;alternate?:string[]};
 const formGuides:Record<string,Guide>=guides;
 const lyingCurl='videos/0586-17lJ1kr.gif';
@@ -110,6 +111,7 @@ function Viewer({move,startZoom,notes,bookmarked,required,onClose,onFavorite,onN
  {!failed?<img src={mediaSrc} alt={photo?((photo.frames.start?(pose==='start'?'Start position: ':'Finish position: '):'')+photo.alt):'Animation for '+move.name} ref={image} draggable={false} onError={()=>setFailed(true)} style={{transform:'translate('+offset[0]+'px,'+offset[1]+'px) scale('+level+')'}}/>:<p>Visual couldn’t load. Try reopening the exercise.</p>}</div>
  <div className="zoomControls" aria-label="Visual zoom"><button onClick={()=>change(level-.25)} disabled={level<=1} aria-label="Zoom out">−</button><button onClick={()=>{setOffset([0,0]);setLevel(1)}} aria-label="Reset zoom">{Math.round(level*100)}%</button><button onClick={()=>change(level+.25)} disabled={level>=4} aria-label="Zoom in">+</button><button onClick={()=>setExpanded(!expanded)}>{expanded?'Exit fullscreen':'Fullscreen'}</button><span>{photo?(photo.credit??'Exercise data by RepDB'):'© Gym Visual'}</span></div></div>:null}
  <div className="viewerBody">{guide?<section className="formPanel" aria-labelledby="form-heading"><h3 id="form-heading">{activeDemo?.[1]?'Form & video':'Form notes'}</h3>{guide.qualifier?<p className="formQualifier">{guide.qualifier}</p>:null}{activeDemo?.[1]?<div className="videoLinks"><a href={safeLink(activeDemo[1])} target="_blank" rel="noreferrer">{activeDemo[0]} ↗</a>{videoSrc?<button className="subButton" aria-expanded={showVideo} onClick={()=>setShowVideo(!showVideo)}>{showVideo?'Hide video player':'▶ Play demo here'}</button>:null}</div>:null}{showVideo&&videoSrc?<iframe className="formVideo" src={videoSrc} title={activeDemo?.[0]??'Exercise demo'} allow="encrypted-media; picture-in-picture; web-share" allowFullScreen/>:null}<ul className="formCues">{guide.cues.map(cue=><li key={cue}>{cue}</li>)}</ul><p className="formAvoid"><strong>Watch for:</strong> {guide.avoid}</p></section>:null}{move.reference&&move.id!=='rl-leg-curl'?<p>{move.reference}</p>:null}{!guide&&move.instructions?.en&&typeof move.instructions.en==='string'?<p>{move.instructions.en}</p>:null}{links.length?<div className="refLinks">{links.filter(x=>Array.isArray(x)&&typeof x[0]==='string'&&typeof x[1]==='string').map(([label,url])=><a key={url} href={safeLink(url)} target="_blank" rel="noreferrer">{label} ↗</a>)}</div>:null}
+ <MuscleMap move={move} />
  <button className="subButton" disabled={required} onClick={onFavorite}>{required?'In your collection':bookmarked?'Remove from collection':'Save to collection'}</button>
  {group(move.target)!=='Cardio'?<fieldset className="notes"><legend>Personal notes <span> / only on this device</span></legend>{(['kg','sets','reps'] as const).map(k=><label key={k}>{k}<input type="number" min="0" step={k==='kg'?'0.5':'1'} inputMode={k==='kg'?'decimal':'numeric'} value={notes?.[k]??''} onChange={e=>onNote(k,e.target.value)}/></label>)}</fieldset>:null}
  </div></dialog>
