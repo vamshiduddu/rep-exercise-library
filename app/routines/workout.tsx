@@ -59,7 +59,7 @@ export function Workout({session,history,onChange,onFinish,onDiscard}:{
     return <li key={m.id}><button type="button" className={styles.queueButton} aria-current={i===index?'step':undefined} onClick={()=>go(i)}><span aria-hidden="true">{done?'✓':String(i+1).padStart(2,'0')}</span><span>{m.name}</span>{done?<span className={styles.srOnly}>, sets logged</span>:null}</button></li>
   })}</ol>
 
-  <form onSubmit={e=>{e.preventDefault();onFinish()}} className={styles.workoutForm}>
+  <form onSubmit={e=>e.preventDefault()} className={styles.workoutForm}>
    <h3 className={styles.workoutExerciseTitle} tabIndex={-1} ref={exerciseTitle}>{movement.name}</h3>
    <div className={styles.workoutLayout}>
     <ExercisePreview key={movement.id} id={movement.id} name={movement.name} />
@@ -89,10 +89,10 @@ export function Workout({session,history,onChange,onFinish,onDiscard}:{
    <div className={styles.workoutNav}>
     <button type="button" className="subButton" disabled={index===0} onClick={()=>go(index-1)}>← Previous</button>
     <span className={styles.position}>{index+1} / {count}</span>
-    {index+1<count?<button type="button" className="primary" onClick={()=>go(index+1)}>Next exercise →</button>:<button className="primary" disabled={!total}>Finish workout</button>}
+    {index+1<count?<button key="next" type="button" className="primary" onClick={e=>{e.preventDefault();go(index+1);}}>Next exercise →</button>:<button key="finish" type="button" className="primary" disabled={!total} onClick={onFinish}>Finish workout</button>}
    </div>
    <div className={styles.workoutFoot}>
-    {index+1<count?<button className={styles.textButton} disabled={!total}>Finish workout</button>:null}
+    {index+1<count?<button type="button" className={styles.textButton} disabled={!total} onClick={onFinish}>Finish workout</button>:null}
     {!confirmDiscard?<button type="button" className={styles.textButton} onClick={()=>setConfirmDiscard(true)}>Discard</button>:<><button type="button" className="subButton" onClick={onDiscard}>Discard workout</button><button type="button" className={styles.textButton} onClick={()=>setConfirmDiscard(false)}>Keep logging</button></>}
    </div>
   </form>
