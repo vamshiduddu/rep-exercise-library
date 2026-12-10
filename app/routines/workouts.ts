@@ -1,6 +1,7 @@
 import seeded from '../../data/exercises.json';
 
 export const exercises = seeded.filter(x => x.target !== 'cardiovascular system' && x.id !== 'rl-butterfly-stretch').sort((a,b) => a.name.localeCompare(b.name));
+export const exerciseById = new Map(seeded.map(exercise => [exercise.id,exercise]));
 export const exerciseNames = new Map(seeded.map(({id,name}) => [id,name]));
 export const unit = (exerciseId:string) => exerciseNames.get(exerciseId) ?? 'Exercise unavailable';
 export const storageKey = 'rep-routines:v1';
@@ -8,7 +9,7 @@ export const storageKey = 'rep-routines:v1';
 export type Routine = {id:string; name:string; exercises:string[]};
 export type SetEntry = {id:string; reps:string; load:string};
 export type Movement = {id:string; name:string; sets:SetEntry[]};
-export type Session = {id:string; name:string; movements:Movement[]};
+export type Session = {id:string; name:string; movements:Movement[]; currentMovementId?:string};
 export type Completed = Session & {completedAt:string};
 export type Data = {routines:Routine[]; active:Session|null; history:Completed[]};
 export const initialData:Data = {routines:[], active:null, history:[]};
@@ -16,8 +17,11 @@ export function newSet():SetEntry {return {id:crypto.randomUUID(),reps:'',load:'
 export function newSession(routine:Routine):Session {
   return {id:crypto.randomUUID(),name:routine.name,movements:routine.exercises.map(id=>({id,name:unit(id),sets:[newSet()]}))};
 }
+export function loggedSet(s:SetEntry) {
+  return /^[1-9]\d*$/.test(s.reps)&&Number(s.reps)<=999&&(s.load.trim()===''||(Number.isFinite(Number(s.load))&&Number(s.load)>=0&&Number(s.load)<=9999));
+}
 export function completedMovements(session:Session):Movement[] {
-  return session.movements.map(m=>({...m,sets:m.sets.filter(s=>/^[1-9]\d*$/.test(s.reps)&&Number(s.reps)<=999&&(s.load.trim()===''||(Number.isFinite(Number(s.load))&&Number(s.load)>=0&&Number(s.load)<=9999))) })).filter(m=>m.sets.length);
+  return session.movements.map(m=>({...m,sets:m.sets.filter(loggedSet)})).filter(m=>m.sets.length);
 }
 export function readData():Data {
   try {

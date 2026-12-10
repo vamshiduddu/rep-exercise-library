@@ -1,6 +1,6 @@
 # Rep Library
 
-A mobile-first training and food diary, built with the Next.js App Router and TypeScript. Training identifies exercises and shows demos and muscle maps. Routines saves reusable strength workouts and session history. Diet logs meals and scales nutrition from the label values you enter.
+A mobile-first training and food diary, built with the Next.js App Router and TypeScript. Training identifies exercises and shows demos and muscle maps. Routines saves reusable strength workouts and session history. Diet combines a browser-local food log with a Telugu-first meal guide, a three-day rotation, and recipes that can prefill the meal form without guessing your portions.
 
 ```sh
 npm ci

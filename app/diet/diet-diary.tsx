@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { amountText, basis, dayKey, DIARY_KEY, EMPTY_DIARY, mealSlots, nutrition, parseDiary, shiftDay, units, validDate, type Diary, type Ingredient, type Meal, type MealSlot, type Template, type Unit } from './diet-data';
 
+import type { GuideMeal } from './meal-guide-data';
+
 type DraftLine = { id: string; name: string; amount: string; unit: Unit; kcal: string; protein: string };
 type Draft = { name: string; slot: MealSlot; ingredients: DraftLine[]; editId?: string };
 const number = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 1 });
@@ -13,6 +15,12 @@ const toDraft = (meal: Template | Meal, editId?: string): Draft => ({
   name:meal.name, slot:meal.slot, editId,
   ingredients:meal.ingredients.map(i=>({ id:i.id, name:i.name, unit:i.unit, amount:String(i.amount), kcal:i.kcal?.toString() ?? '', protein:i.protein?.toString() ?? '' })),
 });
+function guideDraft(meal: GuideMeal):Draft {
+  return {
+    name:meal.name, slot:meal.slot,
+    ingredients:(meal.logIngredients??meal.ingredients).map(i=>({...blankLine(),name:i.name,unit:i.unit??'g'})),
+  };
+}
 function getIngredient(i: DraftLine): Ingredient {
   return {
     id:i.id, name:i.name.trim(), amount:Number(i.amount), unit:i.unit,
@@ -55,16 +63,26 @@ function MealCard({ meal, onEdit, onRemove }: { meal:Meal; onEdit:()=>void; onRe
   </article>;
 }
 
-export function DietDiary() {
+export function DietDiary({starter}:{starter?:{key:string;meal:GuideMeal}|null}) {
   const [diary,setDiary]=useState<Diary>(EMPTY_DIARY), [day,setDay]=useState(''), [today,setToday]=useState('');
   const [draft,setDraft]=useState<Draft|null>(null), [status,setStatus]=useState(''), [saveError,setSaveError]=useState('');
   const [removed,setRemoved]=useState<Meal|null>(null);
+  const [handledStarter,setHandledStarter]=useState('');
+  const incoming=starter&&starter.key!==handledStarter?starter:null;
   const composer=useRef<HTMLDivElement>(null);
   const nameInput=useRef<HTMLInputElement>(null);
   useEffect(()=>{
     const local=dayKey();setDay(local);setToday(local);
     try {setDiary(parseDiary(localStorage.getItem(DIARY_KEY)));} catch {setSaveError('Browser storage is unavailable. Changes won’t survive a refresh.');}
   },[]);
+  useEffect(()=>{
+    if(!incoming||draft)return;
+    setHandledStarter(incoming.key);
+    setDraft(guideDraft(incoming.meal));
+    setStatus('');
+    requestAnimationFrame(()=>composer.current?.scrollIntoView({block:'nearest',behavior:'instant'}));
+  },[draft,incoming]);
+
   const open=!!draft;
   useEffect(()=>{if(open)nameInput.current?.focus({preventScroll:true});},[open]);
 
@@ -106,8 +124,8 @@ export function DietDiary() {
     setDraft(null);setRemoved(null);setStatus(draft.editId?'Updated “'+name+'”.':'Logged “'+name+'”.');
   }
 
-  if(!day)return <main id="main" className="shell dietShell"><p className="eyebrow"><i/> DIET</p><h1>Food diary.</h1><p>Opening your diary…</p></main>;
-  return <main id="main" className="shell dietShell">
+  if(!day)return <section className="dietShell"><p className="eyebrow"><i/> DIET</p><h1>Food diary.</h1><p>Opening your diary…</p></section>;
+  return <section className="dietShell" aria-label="Food diary">
     <header className="dietHero"><div><p className="eyebrow"><i/> REP LIBRARY / DIET</p><h1>Food <em>diary.</em></h1><p>Log meals, reuse recipes, and adjust portions without starting over.</p></div><span className="dietDevice">ON THIS DEVICE</span></header>
     <div className="dietToolbar">
       <div className="dietDate">
@@ -118,6 +136,11 @@ export function DietDiary() {
       </div>
       <button className="dietAction" onClick={()=>begin(blankDraft())}>+ Log meal</button>
     </div>
+    {incoming&&draft?<div className="dietStarterPrompt">
+      <p>You already have a meal open. Replace it with “{incoming.meal.name}”?</p>
+      <button className="dietAction" onClick={()=>{setHandledStarter(incoming.key);begin(guideDraft(incoming.meal));}}>Use guide meal</button>
+      <button className="dietOutline" onClick={()=>setHandledStarter(incoming.key)}>Keep current meal</button>
+    </div>:null}
     <div className="dietStats" aria-label="Day totals">
       <div><p>Calories logged</p><strong>{daily.kcalCovered>0?number.format(daily.kcal):'—'}</strong><span> kcal</span></div>
       <div><p>Protein logged</p><strong>{daily.proteinCovered>0?number.format(daily.protein):'—'}</strong><span> g</span></div>
@@ -170,5 +193,5 @@ export function DietDiary() {
       </div>
     </div>
     <p className="dietPrivacy">Your diary and repeat meals stay in this browser. They don’t sync across devices.</p>
-  </main>;
+  </section>;
 }

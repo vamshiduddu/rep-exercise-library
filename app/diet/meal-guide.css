@@ -1,0 +1,62 @@
+
+.dietModule{padding-top:clamp(19px,4vw,40px)}
+.dietModule .dietShell{padding-top:13px}
+.dietMode{display:inline-flex;gap:4px;padding:4px;border:1px solid #4d392d;background:#211913;border-radius:13px}
+.dietMode button{border:0;background:transparent;color:#d6c3b4;border-radius:9px;padding:9px 13px;font-weight:750;font-size:14px;min-height:42px}
+.dietMode button[aria-pressed=true]{background:#f7ae83;color:#2a180f}
+.dietMode button[aria-pressed=false]:hover{background:#3a2b20}
+.dietStarterPrompt{padding:11px 13px;border:1px solid #6f4e38;border-radius:10px;background:#2a211a;color:#efdbc9;margin:12px 0}
+.dietStarterPrompt p{margin:0 0 7px}
+.dietStarterPrompt button{margin-right:6px}
+.mealGuide{padding:13px 0 42px;--guide-line:#4a392d;--guide-panel:#211a15;--guide-muted:#cbb9a9}
+.guideHero{min-height:250px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:12px;align-items:center;padding:clamp(21px,5vw,53px);border:1px solid #654934;background:radial-gradient(ellipse at 86% 25%,#5b3926,#2b2118 59%,#251b15);border-radius:23px}
+.guideHero h1{font-size:clamp(42px,7.15vw,87px);font-weight:830;line-height:.98;letter-spacing:-.078em;margin:0;max-width:14ch}
+.guideHero em{color:var(--accent);font-style:normal}
+.guideHero p:not(.eyebrow){color:#e9cdb8;margin:14px 0;max-width:36ch}
+.guideHeroArt{color:#ffbd8a;display:grid;justify-items:center;min-width:0}
+.guideHeroArt svg{width:min(100%,235px);height:auto}
+.guideHeroArt span{font-size:13px;color:#ead4c2;text-align:center}
+.guidePlan,.guideCollection,.guidePrep{margin-top:34px}
+.guideSectionHeader{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:13px}
+.guideSectionHeader .eyebrow{margin:0 0 4px}
+.guideSectionHeader h2{font-size:clamp(26px,4.4vw,42px);line-height:1.08;margin:0;letter-spacing:-.05em}
+.guideSectionHeader p:not(.eyebrow){font-size:14px;margin:7px 0 0;color:var(--guide-muted)}
+.guideChips{display:flex;gap:6px;flex-wrap:wrap}
+.guideChips button,.guideOutline,.guideLog{border:1px solid #73503a;background:#30231a;color:#ffead7;font-size:13px;font-weight:750;min-height:40px;padding:7px 12px;border-radius:9px}
+.guideChips button:hover,.guideOutline:hover,.guideLog:hover{background:#4c3425}
+.guideChips button[aria-pressed=true]{background:#ffae7e;color:#2b190f;border-color:#ffae7e}
+.guideLog{background:#f0ba91;color:#2b1b12;border-color:#f0ba91}
+.guideLog:hover{background:#ffd3b2;color:#2b1b12}
+.guidePlanNote{font-size:13px;color:#ffccab;margin:6px 0 8px;font-weight:750}
+.guidePlanGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.guidePlanGrid button{text-align:left;position:relative;display:grid;gap:4px;align-content:start;padding:12px 23px 10px 11px;min-height:78px;border:1px solid var(--guide-line);border-radius:10px;background:var(--guide-panel);font-size:14px;line-height:1.25;overflow-wrap:anywhere}
+.guidePlanGrid button:hover{border-color:var(--accent)}
+.guidePlanGrid span:first-child{color:var(--guide-muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.guidePlanArrow{position:absolute;top:8px;right:8px;color:var(--accent)}
+.guideCollection{scroll-margin-top:15px}
+.guideRecipes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;align-items:start}
+.guideRecipe{--plate:#e4ad79;scroll-margin-top:15px;min-width:0;border:1px solid var(--guide-line);background:var(--guide-panel);border-radius:15px;overflow:hidden}
+.guideColor-green{--plate:#bdcb8e}.guideColor-gold{--plate:#e7ba79}.guideColor-red{--plate:#ec9f85}.guideColor-violet{--plate:#cdb4e3}
+.guideArt{height:104px;display:flex;align-items:center;justify-content:space-between;gap:0;padding:5px 13px;background:radial-gradient(ellipse at 86% 69%,#4e3526,#2e231b 69%);color:var(--plate);border-bottom:1px solid var(--guide-line)}
+.guideArt span{font-size:10px;font-weight:800;letter-spacing:.1em;line-height:1.2}
+.guideArt svg{height:100%;max-width:60%}
+.guideRecipeBody{padding:14px}
+.guideTime{color:var(--plate);font-size:11px;font-weight:750;margin:0 0 4px}
+.guideRecipe h3{font-size:19px;line-height:1.18;letter-spacing:-.025em;margin:0}
+.guideTelugu{color:#f7d2b2;margin:4px 0 0;font-size:13px}
+.guideDescription{font-size:14px;color:var(--guide-muted);margin:8px 0}
+.guideRecipeActions{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}
+.guideRecipeSteps{margin-top:12px;padding-top:11px;border-top:1px solid var(--guide-line);font-size:13px;color:var(--guide-muted)}
+.guideRecipeSteps h4{margin:0;color:var(--ink);font-size:13px}
+.guideRecipeSteps p,.guideRecipeSteps ol{margin:6px 0 10px}
+.guideRecipeSteps ol{padding-left:18px}
+.guideRecipeSteps li:not(:last-child){margin-bottom:5px}
+.guideRecipeSteps .guideTip{padding:8px 9px;border:1px solid #624731;border-radius:8px;background:#302217;color:#f4cfb2}
+.guidePrepGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.guidePrepGrid article{padding:13px;border:1px solid var(--guide-line);border-radius:10px;background:var(--guide-panel)}
+.guidePrepGrid span{font-size:11px;color:var(--accent);font-weight:800}
+.guidePrepGrid h3{font-size:15px;line-height:1.25;margin:3px 0 5px}
+.guidePrepGrid p,.guideFootnote{font-size:13px;color:var(--guide-muted);margin:0}
+.guideFootnote{margin:22px 0 0}
+@media(max-width:800px){.guideRecipes{grid-template-columns:repeat(2,minmax(0,1fr))}.guidePlanGrid,.guidePrepGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:490px){.guideHero{min-height:220px;grid-template-columns:minmax(0,1fr);position:relative;overflow:hidden}.guideHero>div:first-child{position:relative;z-index:1}.guideHeroArt{position:absolute;bottom:-44px;right:-50px;width:216px;opacity:.22;pointer-events:none}.guideHeroArt span{display:none}.guideRecipes{grid-template-columns:minmax(0,1fr)}.guideArt{height:88px}.guidePlan,.guideCollection,.guidePrep{margin-top:27px}.guidePlanGrid button{min-height:68px}.dietMode{max-width:100%}.dietMode button{padding:8px 10px}}

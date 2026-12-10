@@ -45,3 +45,61 @@
 .history ul{padding-left:18px;margin-bottom:0}
 .history li span{display:block;color:var(--muted)}
 @media(max-width:560px){.shell{padding-top:18px}.hero{align-items:flex-start;flex-direction:column;gap:16px}.picker{grid-template-columns:1fr}.picker button{justify-self:start}}
+
+/* Focused workout mode and visual routine cards */
+.active,.routineCard{min-width:0;border:1px solid var(--line);border-radius:18px;padding:clamp(14px,3vw,25px);background:var(--surface)}
+.active{margin-bottom:28px;scroll-margin-top:12px;border-color:#704936;background:radial-gradient(ellipse at 95% 0%,#342319 0%,#211b16 40%,#191714 100%)}
+.active h2,.workoutExerciseTitle,.routineCard h3,.empty h3{margin:0 0 10px;line-height:1.2;letter-spacing:-.028em;overflow-wrap:anywhere}
+.active h2{margin-bottom:0;font-size:clamp(25px,5vw,42px)}
+.activeHead{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.activeHead .kicker{display:flex;align-items:center;gap:7px}
+.activeHead i{display:inline-block;background:var(--accent);width:7px;height:7px;border-radius:50%}
+.activeCount{color:var(--accent);font-size:.8rem;font-weight:750;text-align:right;flex:0 0 auto}
+.progressLabel{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:18px;color:var(--muted);font-size:.8rem}
+.progressLabel span:first-child{color:var(--ink);font-weight:850}
+.progress{width:100%;height:6px;display:block;margin:8px 0 12px;border:0;background:#3c322a;accent-color:var(--accent);border-radius:99px}
+.progress::-webkit-progress-bar{background:#3c322a;border-radius:99px}
+.progress::-webkit-progress-value{background:var(--accent);border-radius:99px}
+.progress::-moz-progress-bar{background:var(--accent);border-radius:99px}
+.queue{display:flex;gap:8px;overflow-x:auto;max-width:100%;list-style:none;padding:5px 4px 9px;margin:0 0 16px;scrollbar-color:#745342 transparent}
+.queue li{flex:0 0 auto}
+.queueButton{min-height:44px;max-width:min(220px,63vw);display:flex;align-items:center;gap:7px;text-align:left;border:1px solid var(--line);border-radius:9px;padding:5px 10px;background:#211c18;color:var(--muted);font-size:.79rem;font-weight:650;line-height:1.3}
+.queueButton span:first-child,.order,.emptySteps span{color:var(--accent);font-variant-numeric:tabular-nums;font-weight:800}
+.queueButton[aria-current]{border-color:var(--accent);color:var(--ink);background:#423022}
+.workoutLayout{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(15px,3vw,26px)}
+.preview{margin:0;min-width:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#1b1815}
+.previewStage{height:clamp(145px,27vw,240px);display:grid;place-items:center;background:radial-gradient(ellipse at center,#3d2b20,#211b17 70%)}
+.previewStage img{display:block;max-height:100%;max-width:100%;object-fit:contain}
+.previewStage .gif{height:min(100%,180px);width:auto;border-radius:8px}
+.previewStage .still{width:100%;height:100%}
+.preview figcaption{min-height:42px;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 8px 4px 10px;color:var(--muted);font-size:.73rem}
+.preview figcaption button{min-height:36px;font-size:.72rem;white-space:nowrap}
+.previewBlank{display:grid;justify-items:center;gap:4px;color:var(--muted);padding:12px;text-align:center;font-size:.78rem}
+.previewBlank svg{color:var(--accent)}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}
+.tags span{font-size:.74rem;padding:3px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.logging>button{margin:0 0 9px}
+.logging .movement{margin:0}
+.logging .movement legend>span{font-size:.72rem;color:var(--muted);font-weight:500;padding-left:5px}
+.logging .setRow{max-width:100%}
+.hint{font-size:.76rem;color:var(--muted);margin:8px 0 0}
+.workoutNav{display:grid;grid-template-columns:auto 1fr auto;gap:6px;align-items:center;padding:12px 0 0;margin-top:13px;border-top:1px solid var(--line)}
+.workoutNav button,.workoutFoot button{min-height:44px}
+.position{text-align:center;color:var(--muted);font-size:.77rem;font-variant-numeric:tabular-nums}
+.workoutFoot{margin-top:7px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+.workoutFoot .textButton{border-color:transparent;color:var(--muted)}
+.routineCard{border-top:2px solid #a86542;background:linear-gradient(160deg,#2a211a,#1b1916 65%)}
+.routineTag{display:inline-flex;align-self:flex-start;align-items:center;gap:7px;color:var(--accent);font-size:.68rem;letter-spacing:.075em;font-weight:850;margin:0 0 7px}
+.routineTag>span{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:#463023;font-size:1rem}
+.routineList{padding:0;list-style:none}
+.routineList li{display:flex;gap:9px;align-items:baseline;border-bottom:1px solid #3b2f27;padding:5px 0}
+.order,.emptySteps span{font-size:.7rem}
+.empty{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;background:radial-gradient(ellipse at 100% 95%,#3a271b,#211a15 60%)}
+.empty>div>p:not(:first-child){color:var(--muted);margin:0 0 13px}
+.emptySteps{list-style:none;display:grid;gap:7px;margin:0;padding:0}
+.emptySteps li{display:flex;align-items:center;gap:9px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;color:var(--muted)}
+.srOnly{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:650px){.workoutLayout{grid-template-columns:minmax(0,1fr)}.previewStage{height:142px}.previewStage .gif{height:132px}.active .workoutNav{grid-template-columns:auto 1fr auto}.active .workoutNav button{padding-inline:9px;font-size:.83rem}.active .workoutNav .position{font-size:.68rem}.empty{grid-template-columns:minmax(0,1fr)}}
+
+.workoutExerciseTitle{font-size:clamp(20px,4vw,29px);scroll-margin-top:14px}
+.workoutExerciseTitle:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}

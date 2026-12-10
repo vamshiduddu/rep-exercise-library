@@ -48,8 +48,8 @@ export function Routines(){
  }
  return <>
   <header className={styles.hero}>
-    <div><p className="eyebrow"><i/> TRAINING / ROUTINES</p><h1>Make it a <em>routine.</em></h1><p>Save your strength exercise order, log each set, and pick up where you left off.</p></div>
-    <button className="primary" disabled={!ready} onClick={()=>edit()}>+ New routine</button>
+    <div><p className="eyebrow"><i/> TRAINING / ROUTINES</p><h1>Make it a <em>routine.</em></h1><p>Build a strength session once. Then follow it one exercise at a time.</p></div>
+    {data.active?<button className="primary" onClick={()=>activePanel.current?.scrollIntoView({block:'start'})}>Resume workout →</button>:<button className="primary" disabled={!ready} onClick={()=>edit()}>+ New routine</button>}
   </header>
   <p className={styles.device}>Routines and workouts are saved in this browser. No account or cloud sync.</p>
   {storageError?<p className={styles.alert} role="alert">Browser storage isn’t available. Changes won’t survive closing or refreshing this page.</p>:null}
@@ -65,12 +65,15 @@ export function Routines(){
     </form>
   </section>:null}
 
-  {data.active?<section ref={activePanel} className={styles.panel} aria-label="Active workout"><Workout session={data.active} history={data.history} onChange={active=>persist({...data,active})} onFinish={finish} onDiscard={()=>{persist({...data,active:null});setNotice('Workout discarded.')}}/></section>:null}
+  {data.active?<section ref={activePanel} className={styles.active} aria-label="Active workout"><Workout key={data.active.id} session={data.active} history={data.history} onChange={active=>persist({...data,active})} onFinish={finish} onDiscard={()=>{persist({...data,active:null});setNotice('Workout discarded.')}}/></section>:null}
 
   <section className={styles.block} aria-labelledby="saved-routines"><h2 id="saved-routines">Saved routines</h2>
-  {!ready?<p className={styles.muted}>Loading routines…</p>:!data.routines.length?<div className={styles.empty}><strong>No routines yet.</strong><p>Start with a workout you repeat, then add the exercises in the order you do them.</p></div>:<div className={styles.grid}>{data.routines.map(r=><article key={r.id} className={styles.panel}>
-    <p className={styles.kicker}>{r.exercises.length} {r.exercises.length===1?'EXERCISE':'EXERCISES'}</p><h3>{r.name}</h3><ol className={styles.routineList}>{r.exercises.map(id=><li key={id}>{unit(id)}</li>)}</ol>
-    <div className={styles.actions}><button className="primary" disabled={!!data.active} onClick={()=>{setNotice('');persist({...data,active:newSession(r)})}}>Start workout</button><button className="subButton" onClick={()=>edit(r)}>Edit</button><button className={styles.textButton} onClick={()=>{if(window.confirm('Delete '+r.name+'? Completed workouts will stay in history.')){persist({...data,routines:data.routines.filter(x=>x.id!==r.id)});if(draft?.id===r.id)setDraft(null);setNotice('Routine deleted.')}}}>Delete</button></div>
+  {!ready?<p className={styles.muted}>Loading routines…</p>:!data.routines.length?<div className={styles.empty}>
+    <div><p className={styles.kicker}>YOUR TRAINING PLAN</p><h3>Start with a session you repeat.</h3><p>Save the order your trainer gave you or make a plan of your own.</p><button className="primary" onClick={()=>edit()}>Create first routine →</button></div>
+    <ol className={styles.emptySteps}><li><span>01</span> Pick exercises</li><li><span>02</span> Set your order</li><li><span>03</span> Start and log sets</li></ol>
+  </div>:<div className={styles.grid}>{data.routines.map(r=><article key={r.id} className={styles.routineCard}>
+    <p className={styles.routineTag}><span aria-hidden="true">↗</span> {r.exercises.length} {r.exercises.length===1?'EXERCISE':'EXERCISES'}</p><h3>{r.name}</h3><ol className={styles.routineList}>{r.exercises.map((id,i)=><li key={id}><span className={styles.order} aria-hidden="true">{String(i+1).padStart(2,'0')}</span>{unit(id)}</li>)}</ol>
+    <div className={styles.actions}><button className="primary" disabled={!!data.active} onClick={()=>{setNotice('');persist({...data,active:newSession(r)})}}>Start workout <span aria-hidden="true">→</span></button><button className="subButton" onClick={()=>edit(r)}>Edit</button><button className={styles.textButton} onClick={()=>{if(window.confirm('Delete '+r.name+'? Completed workouts will stay in history.')){persist({...data,routines:data.routines.filter(x=>x.id!==r.id)});if(draft?.id===r.id)setDraft(null);setNotice('Routine deleted.')}}}>Delete</button></div>
   </article>)}</div>}
   </section>
 
