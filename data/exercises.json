@@ -392,9 +392,9 @@
   },
   {
     "id": "seated-rope-face-pull",
-    "name": "Seated cable rope face pull (tentative)",
+    "name": "Seated cable rope face pull",
     "target": "upper back",
     "equipment": "cable",
-    "reference": "Tentative match from the movement description."
+    "reference": "Bench-seated variation with a rope attachment."
   }
 ]
