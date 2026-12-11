@@ -1,4 +1,14 @@
 {
+  "2137": {
+    "title": "Seated Arnold press · PureGym",
+    "url": "https://www.youtube.com/watch?v=jeJttN2EWCo",
+    "cues": [
+      "Start with dumbbells near your shoulders, palms facing you.",
+      "Rotate the palms forward smoothly as you press; reverse the motion as you lower."
+    ],
+    "avoid": "Forcing the rotation or arching your lower back.",
+    "qualifier": "Seated dumbbell demo; standing is a different setup."
+  },
   "3200": {
     "title": "PureGym · Landmine T-bar row",
     "url": "https://www.youtube.com/watch?v=hYo72r8Ivso",
@@ -421,5 +431,31 @@
       "Let your knees fall outward only as far as comfortable."
     ],
     "avoid": "Don’t bounce or push your knees down."
+  },
+  "rl-military-press": {
+    "title": "Military press",
+    "cues": [
+      "Start with wrists over elbows and the weight near shoulder height.",
+      "Press overhead without leaning back; return under control."
+    ],
+    "avoid": "Turning the press into a push press with a leg drive."
+  },
+  "rl-upright-row": {
+    "title": "Upright row",
+    "cues": [
+      "Lead with the elbows and keep the resistance close to your body.",
+      "Lift only through a comfortable range, then lower under control."
+    ],
+    "avoid": "Pulling higher by swinging or forcing your shoulders."
+  },
+  "0767": {
+    "title": "Smith machine shrug demo",
+    "url": "https://www.youtube.com/watch?v=_beyMmxuNwk",
+    "cues": [
+      "Keep the elbows long and lift your shoulders straight up.",
+      "Pause briefly, then lower your shoulders under control."
+    ],
+    "avoid": "Rolling the shoulders or jerking the bar with your arms.",
+    "qualifier": "Standing, front-of-body Smith machine setup."
   }
 }

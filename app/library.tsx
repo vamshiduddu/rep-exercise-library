@@ -7,7 +7,7 @@ import guides from '../data/form-guides.json';
 import { MuscleMap } from './muscle-map';
 
 const upstream='https://github.com/hasaneyldrm/exercises-dataset', raw='https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/';
-type Move={id:string;name:string;target:string;equipment:string;secondaryMuscles?:unknown;secondary_muscles?:unknown;gif_url?:string;reference?:string;seatedReference?:string;links?:string[][];instructions?:{en?:string}};
+type Move={id:string;name:string;target:string;equipment:string;aliases?:string[];alsoIn?:string[];secondaryMuscles?:unknown;secondary_muscles?:unknown;gif_url?:string;reference?:string;seatedReference?:string;links?:string[][];instructions?:{en?:string}};
 type Guide={title:string;url?:string;cues:string[];avoid:string;qualifier?:string;alternate?:string[]};
 const formGuides:Record<string,Guide>=guides;
 const lyingCurl='videos/0586-17lJ1kr.gif';
@@ -40,7 +40,7 @@ export default function Library(){
  useEffect(()=>{const ss=readStore<Saved>('repSaved',{});setSaved(Object.fromEntries(Object.entries(ss).filter(([,e])=>isMove(e))));setNotes(readStore<Notes>('repNotes',{}))},[]);
  async function loadCatalog(){if(loaded==='loading'||loaded==='ready')return;setLoaded('loading');try{const res=await fetch(raw+'data/exercises.json');if(!res.ok)throw new Error();const json:unknown=await res.json();if(!Array.isArray(json))throw new Error();setDataset(json.filter(isMove));setLoaded('ready')}catch{setLoaded('error')}}
  const collection=useMemo(()=>[...moves,...Object.values(saved).filter(e=>!starterIds.has(e.id)&&!legacyIds.has(e.id))],[saved]);
- const filtered=useMemo(()=>{const q=query.trim().toLowerCase().split(/\s+/).filter(Boolean);return (mode==='collection'?collection:dataset).filter(e=>(filter==='All'||group(e.target)===filter)&&q.every(k=>[e.name,e.target,e.equipment,group(e.target)].join(' ').toLowerCase().includes(k)))},[mode,collection,dataset,filter,query]);
+ const filtered=useMemo(()=>{const q=query.trim().toLowerCase().split(/\s+/).filter(Boolean);return (mode==='collection'?collection:dataset).filter(e=>(filter==='All'||group(e.target)===filter||(Array.isArray(e.alsoIn)&&e.alsoIn.includes(filter)))&&q.every(k=>[e.name,e.target,e.equipment,group(e.target),...(Array.isArray(e.aliases)?e.aliases:[]),...(Array.isArray(e.alsoIn)?e.alsoIn:[])].join(' ').toLowerCase().includes(k)))},[mode,collection,dataset,filter,query]);
  const hasSaved=(m:Move)=>starterIds.has(m.id)||legacyIds.has(m.id)||Object.prototype.hasOwnProperty.call(saved,m.id);
  function switchMode(next:Mode){setMode(next);setFilter('All');setLimit(18);if(next==='explore')void loadCatalog()}
  function favorite(m:Move){if(starterIds.has(m.id)||legacyIds.has(m.id))return;const n={...saved};if(hasSaved(m))delete n[m.id];else n[m.id]=m;setSaved(n);put('repSaved',n)}
@@ -78,7 +78,7 @@ function Card({move,number,bookmarked,notes,onOpen,onZoom}:{move:Move;number:num
  const show=path&&!broken;
  const thumb=photo?.frames.peak;
  const showPhoto=thumb&&!broken;
- const variant=move.reference&&(move.id==='seated-rope-face-pull'||move.id==='rl-tibialis-raise'||move.id==='rl-leg-curl');
+ const variant=move.reference&&(move.id==='seated-rope-face-pull'||move.id==='rl-tibialis-raise'||move.id==='rl-leg-curl'||move.id==='rl-upright-row'||move.id==='rl-military-press'||move.id==='2137'||move.id==='0767');
  return <article className={'card '+slug(g.toLowerCase())}>
   <div className="cardVisual"><span className="serial" aria-hidden="true">/{String(number).padStart(2,'0')}</span><span className="sectionBadge">{g}</span>
    {show?<><button type="button" className="previewWrap" aria-label={'Open animation viewer: '+move.name} onClick={onZoom}><img src={raw+path} alt="" width={180} height={180} loading="lazy" decoding="async" className={play?'motion show':'motion'} onError={()=>setBroken(true)}/><span className="motionPlaceholder" aria-hidden="true">{icon(g)}</span></button><button className="mediaButton" aria-label={'Enlarge animation: '+move.name} onClick={onZoom}>⤢ <span>Zoom</span></button><button className="playMotion" aria-pressed={play} onClick={()=>setPlay(!play)}>{play?'Hide animation':'Play animation'}</button>{play?<span className="inlineCredit">© Gym Visual</span>:null}</>:showPhoto?<><button type="button" className="previewWrap" aria-label={'Open image viewer: '+move.name} onClick={onZoom}><img src={thumb} alt="" width={512} height={512} loading="lazy" decoding="async" className="poseThumb" onError={()=>setBroken(true)}/></button><button className="mediaButton" aria-label={'Enlarge image: '+move.name} onClick={onZoom}>⤢ <span>Zoom</span></button><span className="referenceTag">{photo?.credit?"VIDEO STILL":"ILLUSTRATED FORM"}</span></>:<><CardArt id={move.id} label={g}/>{guide?.url?<button className="mediaButton" onClick={onOpen} aria-label={'Open reference video: '+move.name}>▶ <span>Demo</span></button>:null}<span className="referenceTag">{guide?.url?'VIDEO REFERENCE':guide?'FORM NOTES':move.links?.length?'REFERENCE LINK':'MOVEMENT CARD'}</span></>}

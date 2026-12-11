@@ -133,12 +133,19 @@
   },
   {
     "id": "0602",
-    "name": "Seated reverse fly",
+    "name": "Seated reverse fly (rear delt fly)",
     "target": "delts",
     "equipment": "leverage machine",
     "gif_url": "videos/0602-myfUsKf.gif",
     "catalogId": "0602",
-    "query": "seated reverse fly"
+    "query": "seated reverse fly",
+    "aliases": [
+      "rear delt fly",
+      "rear delt flyes",
+      "rear delt flys",
+      "rear-delt fly",
+      "reverse pec deck"
+    ]
   },
   {
     "id": "0334",
@@ -147,7 +154,11 @@
     "equipment": "dumbbell",
     "gif_url": "videos/0334-DsgkuIt.gif",
     "catalogId": "0334",
-    "query": "dumbbell lateral raise"
+    "query": "dumbbell lateral raise",
+    "aliases": [
+      "lateral raises",
+      "side raises"
+    ]
   },
   {
     "id": "0405",
@@ -165,7 +176,10 @@
     "equipment": "dumbbell",
     "gif_url": "videos/0310-3eGE2JC.gif",
     "catalogId": "0310",
-    "query": "dumbbell front raise"
+    "query": "dumbbell front raise",
+    "aliases": [
+      "front raises"
+    ]
   },
   {
     "id": "0041",
@@ -175,6 +189,55 @@
     "gif_url": "videos/0041-b2Uoz54.gif",
     "catalogId": "0041",
     "query": "barbell front raise"
+  },
+  {
+    "id": "rl-military-press",
+    "name": "Military press",
+    "target": "delts",
+    "equipment": "overhead press",
+    "aliases": [
+      "military shoulder press"
+    ],
+    "reference": "Check the setup with your trainer before using a demo for a specific variation."
+  },
+  {
+    "id": "2137",
+    "name": "Arnold press",
+    "target": "delts",
+    "equipment": "dumbbell",
+    "aliases": [
+      "dumbbell arnold press"
+    ],
+    "reference": "Video shows the seated dumbbell version.",
+    "catalogId": "2137",
+    "gif_url": "videos/2137-Xy4jlWA.gif"
+  },
+  {
+    "id": "0767",
+    "name": "Smith machine shrug",
+    "target": "traps",
+    "equipment": "smith machine",
+    "aliases": [
+      "smith machine shrugs",
+      "smith shrug"
+    ],
+    "alsoIn": [
+      "Shoulders"
+    ],
+    "reference": "Video shows the standing version with the bar in front.",
+    "catalogId": "0767",
+    "gif_url": "videos/0767-OUQ0ZyW.gif"
+  },
+  {
+    "id": "rl-upright-row",
+    "name": "Upright row",
+    "target": "delts",
+    "equipment": "varies by setup",
+    "aliases": [
+      "upright rows",
+      "up right row"
+    ],
+    "reference": "Barbell, cable and dumbbell versions use different setups. Match your trainer’s version."
   },
   {
     "id": "0294",

@@ -34,6 +34,9 @@ const curl: Profile = { primary: ['biceps'], secondary: ['forearms'] };
 const facePull: Profile = { primary: ['rear-delts', 'upper-back'], secondary: ['traps'] };
 const frontRaise: Profile = { primary: ['front-delts'] };
 const exact: Record<string, Profile> = {
+  'rl-military-press': { primary: ['front-delts', 'side-delts'], secondary: ['triceps'] },
+  '2137': { primary: ['front-delts', 'side-delts'], secondary: ['triceps'] },
+  'rl-upright-row': { primary: ['side-delts', 'traps'], secondary: ['biceps'] },
   'rl-db-hip-thrust': { primary: ['glutes'], secondary: ['hamstrings'] },
   'rl-tibialis-raise': { primary: ['calves'] }, // Stable legacy ID: now seated calf raise.
   'personal-0': row,
