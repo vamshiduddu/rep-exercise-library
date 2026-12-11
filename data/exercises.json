@@ -192,13 +192,14 @@
   },
   {
     "id": "rl-military-press",
-    "name": "Military press",
+    "name": "Military press (standing barbell)",
     "target": "delts",
-    "equipment": "overhead press",
+    "equipment": "barbell",
     "aliases": [
       "military shoulder press"
     ],
-    "reference": "Check the setup with your trainer before using a demo for a specific variation."
+    "reference": "Standing, front-of-shoulders barbell version.",
+    "gif_url": "videos/1456-wdRZISl.gif"
   },
   {
     "id": "2137",
@@ -230,14 +231,15 @@
   },
   {
     "id": "rl-upright-row",
-    "name": "Upright row",
+    "name": "Upright row (barbell)",
     "target": "delts",
-    "equipment": "varies by setup",
+    "equipment": "barbell",
     "aliases": [
       "upright rows",
       "up right row"
     ],
-    "reference": "Barbell, cable and dumbbell versions use different setups. Match your trainer’s version."
+    "reference": "Two-handed barbell version, not a cable or dumbbell row.",
+    "gif_url": "videos/0120-UDlhcO8.gif"
   },
   {
     "id": "0294",

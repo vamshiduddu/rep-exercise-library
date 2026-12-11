@@ -13,3 +13,7 @@ The public Next.js routes deploy through the existing GitHub–Vercel project. F
 ## Attribution and launch notes
 
 Exercise metadata from [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset). Existing inline animations are credited to [Gym Visual](https://gymvisual.com/); they are not covered by the dataset's MIT license. [Upstream media notice](https://github.com/hasaneyldrm/exercises-dataset/blob/main/NOTICE.md). Confirm website media rights or substitute cleared media **before marketing the product**. Reference videos link to their publishers. Eligible YouTube videos can also be loaded on demand using YouTube’s privacy-enhanced player. GIFs are externally served, not copied into this repository. Do not publish private logs or nutrition data in this public repository.
+
+## Adding a curated exercise
+
+Publish a new exercise only after checking both an inline visual (prefer an animated GIF) and a playable reference video for the same movement and equipment. Label the variation explicitly, and test the card, zoom, and video in the mobile collection. If either asset is unavailable or the equipment cannot be matched, keep the exercise out of the curated collection until it can be verified.

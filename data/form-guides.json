@@ -433,20 +433,24 @@
     "avoid": "Don’t bounce or push your knees down."
   },
   "rl-military-press": {
-    "title": "Military press",
+    "title": "Standing barbell military press · PureGym",
     "cues": [
       "Start with wrists over elbows and the weight near shoulder height.",
       "Press overhead without leaning back; return under control."
     ],
-    "avoid": "Turning the press into a push press with a leg drive."
+    "avoid": "Turning the press into a push press with a leg drive.",
+    "url": "https://www.youtube.com/watch?v=43GSKivZnw4",
+    "qualifier": "Standing, front-of-shoulders barbell version."
   },
   "rl-upright-row": {
-    "title": "Upright row",
+    "title": "Barbell upright row · ScottHermanFitness",
     "cues": [
       "Lead with the elbows and keep the resistance close to your body.",
       "Lift only through a comfortable range, then lower under control."
     ],
-    "avoid": "Pulling higher by swinging or forcing your shoulders."
+    "avoid": "Pulling higher by swinging or forcing your shoulders.",
+    "url": "https://www.youtube.com/watch?v=amCU-ziHITM",
+    "qualifier": "Two-handed barbell version, not a cable or dumbbell row."
   },
   "0767": {
     "title": "Smith machine shrug demo",
