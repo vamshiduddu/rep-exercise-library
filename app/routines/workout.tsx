@@ -70,10 +70,10 @@ export function Workout({session,history,onChange,onFinish,onDiscard}:{
      <p className={styles.prior}>{last?<><strong>Last time:</strong> {last.sets.map(setLabel).join(' · ')}</>:'No previous sets logged.'}</p>
      {last&&!hasDraft?<button type="button" className="subButton" onClick={()=>patch(()=>last.sets.map(s=>({...s,id:crypto.randomUUID()})))}>Fill last sets</button>:null}
      <fieldset className={styles.movement} aria-label={'Sets for '+movement.name}>
-      <legend>Sets <span>{filled} logged</span></legend>
+      <legend>Sets <span>{movement.targetReps?'Target: '+movement.targetReps+' reps · ':''}{filled} logged</span></legend>
       {movement.sets.map((s,i)=><div className={styles.setRow} key={s.id}>
        <span className={styles.setIndex}>Set {i+1}</span>
-       <label className={styles.field}>Reps<input aria-label={movement.name+' set '+(i+1)+' reps'} type="number" inputMode="numeric" min="1" max="999" step="1" value={s.reps} onChange={e=>syncSet(s.id,'reps',e.target.value)} placeholder="–" /></label>
+       <label className={styles.field}>Reps<input aria-label={movement.name+' set '+(i+1)+' reps'} type="number" inputMode="numeric" min="1" max="999" step="1" value={s.reps} onChange={e=>syncSet(s.id,'reps',e.target.value)} placeholder={movement.targetReps?String(movement.targetReps):'–'} /></label>
        <label className={styles.field}>Weight (kg)<input aria-label={movement.name+' set '+(i+1)+' weight in kg'} type="number" inputMode="decimal" min="0" max="9999" step="any" value={s.load} onChange={e=>syncSet(s.id,'load',e.target.value)} placeholder="–" /></label>
        <button type="button" className={styles.icon} aria-label={'Remove set '+(i+1)+' for '+movement.name} disabled={movement.sets.length===1} onClick={()=>patch(sets=>sets.filter(x=>x.id!==s.id))}>×</button>
       </div>)}

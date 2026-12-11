@@ -6,16 +6,21 @@ export const exerciseNames = new Map(seeded.map(({id,name}) => [id,name]));
 export const unit = (exerciseId:string) => exerciseNames.get(exerciseId) ?? 'Exercise unavailable';
 export const storageKey = 'rep-routines:v1';
 
-export type Routine = {id:string; name:string; exercises:string[]};
+export type Routine = {id:string; name:string; exercises:string[]; customNames?:Record<string,string>; target?:{sets:number;reps:number}};
 export type SetEntry = {id:string; reps:string; load:string};
-export type Movement = {id:string; name:string; sets:SetEntry[]};
+export type Movement = {id:string; name:string; sets:SetEntry[]; targetReps?:number};
 export type Session = {id:string; name:string; movements:Movement[]; currentMovementId?:string};
 export type Completed = Session & {completedAt:string};
 export type Data = {routines:Routine[]; active:Session|null; history:Completed[]};
 export const initialData:Data = {routines:[], active:null, history:[]};
 export function newSet():SetEntry {return {id:crypto.randomUUID(),reps:'',load:''};}
+export const routineName = (routine:Routine, id:string) => routine.customNames?.[id] ?? unit(id);
 export function newSession(routine:Routine):Session {
-  return {id:crypto.randomUUID(),name:routine.name,movements:routine.exercises.map(id=>({id,name:unit(id),sets:[newSet()]}))};
+  const target = routine.target;
+  return {id:crypto.randomUUID(),name:routine.name,movements:routine.exercises.map(id=>({
+    id,name:routineName(routine,id),sets:Array.from({length:target?.sets ?? 1},newSet),
+    ...(target?{targetReps:target.reps}:{})
+  }))};
 }
 export function loggedSet(s:SetEntry) {
   return /^[1-9]\d*$/.test(s.reps)&&Number(s.reps)<=999&&(s.load.trim()===''||(Number.isFinite(Number(s.load))&&Number(s.load)>=0&&Number(s.load)<=9999));
