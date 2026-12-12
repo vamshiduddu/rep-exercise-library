@@ -461,5 +461,50 @@
     ],
     "avoid": "Rolling the shoulders or jerking the bar with your arms.",
     "qualifier": "Standing, front-of-body Smith machine setup."
+  },
+  "0430": {
+    "title": "ScottHermanFitness · Standing overhead dumbbell triceps extension",
+    "url": "https://www.youtube.com/watch?v=-Vyt2QdsR7E",
+    "cues": [
+      "Hold one dumbbell with both hands above your head.",
+      "Bend at the elbows to lower it behind your head, then straighten your arms smoothly."
+    ],
+    "avoid": "Arching your lower back or forcing a deeper stretch."
+  },
+  "0351": {
+    "title": "ScottHermanFitness · Lying dumbbell triceps extension",
+    "url": "https://www.youtube.com/watch?v=MO_03opCc0g",
+    "cues": [
+      "Lie on a flat bench with a dumbbell in each hand, palms facing each other.",
+      "Keep your upper arms steady as you lower the dumbbells beside your head."
+    ],
+    "avoid": "Turning the movement into a chest press by moving the upper arms."
+  },
+  "0030": {
+    "title": "ScottHermanFitness · Close-grip barbell bench press",
+    "url": "https://www.youtube.com/watch?v=nEF0bv2FW94",
+    "cues": [
+      "Use a flat bench and take a narrower grip than your usual bench press.",
+      "Lower with control and keep your wrists stacked above your forearms."
+    ],
+    "avoid": "Gripping so narrowly that your wrists bend sharply inward."
+  },
+  "0207": {
+    "title": "MyTrainingPRO · Reverse-grip cable triceps pushdown",
+    "url": "https://www.youtube.com/watch?v=i8awVst0IZ0",
+    "cues": [
+      "Grip the straight bar palms up and keep your elbows by your sides.",
+      "Straighten your arms without curling your wrists, then let the bar rise slowly."
+    ],
+    "avoid": "Rocking your torso to move the bar."
+  },
+  "0200": {
+    "title": "OriGym · Cable rope triceps pushdown",
+    "url": "https://www.youtube.com/watch?v=ZzNuKaKwCJA",
+    "cues": [
+      "Hold the rope ends with your palms facing each other and elbows near your sides.",
+      "Straighten your elbows, letting the rope ends separate naturally at the bottom."
+    ],
+    "avoid": "Swinging your shoulders or jerking the rope downward."
   }
 }

@@ -116,12 +116,52 @@
     "gif_url": "videos/0636-o1ntciW.gif"
   },
   {
+    "id": "0430",
+    "name": "Standing overhead dumbbell triceps extension",
+    "target": "triceps",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0430-PdmaD0N.gif",
+    "catalogId": "0430"
+  },
+  {
+    "id": "0351",
+    "name": "Lying dumbbell triceps extension",
+    "target": "triceps",
+    "equipment": "dumbbell",
+    "gif_url": "videos/0351-mpKZGWz.gif",
+    "catalogId": "0351"
+  },
+  {
+    "id": "0030",
+    "name": "Close-grip barbell bench press",
+    "target": "triceps",
+    "equipment": "barbell",
+    "gif_url": "videos/0030-J6Dx1Mu.gif",
+    "catalogId": "0030"
+  },
+  {
     "id": "personal-5",
     "name": "Straight-bar cable triceps pushdown",
     "target": "triceps",
     "equipment": "cable",
     "query": "cable pushdown",
     "gif_url": "videos/0201-3ZflifB.gif"
+  },
+  {
+    "id": "0207",
+    "name": "Reverse-grip cable triceps pushdown",
+    "target": "triceps",
+    "equipment": "cable",
+    "gif_url": "videos/0207-VjYliFZ.gif",
+    "catalogId": "0207"
+  },
+  {
+    "id": "0200",
+    "name": "Cable rope triceps pushdown",
+    "target": "triceps",
+    "equipment": "cable",
+    "gif_url": "videos/0200-dU605di.gif",
+    "catalogId": "0200"
   },
   {
     "id": "personal-6",
