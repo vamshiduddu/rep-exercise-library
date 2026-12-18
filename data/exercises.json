@@ -50,6 +50,23 @@
     ]
   },
   {
+    "id": "3470",
+    "name": "Forward lunge (in place)",
+    "target": "quads",
+    "equipment": "body weight",
+    "secondaryMuscles": [
+      "glutes",
+      "adductors"
+    ],
+    "aliases": [
+      "Forward lunges in place",
+      "Forward lunge bodyweight",
+      "Alternating forward lunges"
+    ],
+    "gif_url": "videos/3470-kMzUs9Y.gif",
+    "catalogId": "3470"
+  },
+  {
     "id": "rl-tibialis-raise",
     "name": "Seated Calf Raise (Plate-Loaded)",
     "target": "calves",
