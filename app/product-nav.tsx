@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
-const modules = [['/', 'Training'], ['/routines', 'Routines'], ['/diet', 'Diet']] as const;
+const modules = [['/', 'Training'], ['/routines', 'Routines'], ['/stretches', 'Stretches'], ['/diet', 'Diet']] as const;
 
 export function ProductNav() {
   const path = usePathname().replace(/\/$/, '') || '/';

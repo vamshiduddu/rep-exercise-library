@@ -54,3 +54,13 @@
 @media(forced-colors:active){.muscleRegion.tone-primary{fill:Highlight;stroke:HighlightText}.muscleRegion.tone-secondary{fill:CanvasText;stroke:Canvas}.muscleSwatch{forced-color-adjust:none}}
 .productNav a[aria-current="page"]{background:#30231b;color:var(--accent)}
 @media(max-width:370px){.topInner{gap:5px}.topInner .brand{gap:5px;font-size:11px}.topInner .logo{height:24px}.productNav{gap:2px}.productNav a{padding:5px 4px;font-size:11px}}
+
+/* Stretch guide uses the same cards and zoom viewer as Training. */
+.stretchHero{margin-top:28px;padding:clamp(20px,4vw,42px);border:1px solid var(--line);border-radius:18px;background:radial-gradient(ellipse at top right,#37231c,#1a1917 68%);}
+.stretchHero h1{margin:8px 0 12px;font-size:clamp(38px,7vw,68px);line-height:1;letter-spacing:-.055em}
+.stretchHero p:not(.eyebrow){margin:8px 0 0;max-width:58ch;color:var(--muted)}
+.stretchHero .stretchSafety{font-size:13px}
+.stretchTarget{display:grid;gap:3px;margin:8px 0;color:var(--ink);font-size:.84rem;line-height:1.35}
+.stretchTarget span{color:var(--accent);font-size:.69rem;font-weight:700;text-transform:uppercase;letter-spacing:.045em}
+@media(max-width:420px){.topInner{gap:6px}.topInner .brand{gap:5px;font-size:11px}.top nav.productNav{gap:1px}.top nav.productNav a{padding-inline:5px;font-size:11px}}
+@media(max-width:340px){.topInner .brandLight{display:none}.top nav.productNav a{padding-inline:5px}}
