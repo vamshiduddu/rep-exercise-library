@@ -4,6 +4,15 @@ export const stretchDetails = [
   { id: '0613', area: 'Front of the thigh (quads)', region: 'Lower body' },
   { id: '1377', area: 'Back of the lower leg (calf)', region: 'Lower body' },
   { id: '1365', area: 'Upper back, between the shoulder blades', region: 'Upper body' },
+  { id: '0669', area: "Back of the shoulder (rear delt)", region: "Upper body" },
+  { id: '0643', area: "Back of the upper arm (triceps)", region: "Upper body" },
+  { id: '1403', area: "Side of the neck and top of the opposite shoulder", region: "Upper body" },
+  { id: '1167', area: "Chest and front of the shoulders", region: "Upper body" },
+  { id: '1346', area: "Side of the upper back, below the armpit", region: "Upper body" },
+  { id: '0794', area: "Side of the torso and ribs", region: "Upper body" },
+  { id: '2567', area: "Outer hip and buttock of the crossed leg", region: "Lower body" },
+  { id: '2571', area: "Inner thighs (hip adductors)", region: "Lower body" },
+  { id: '1407', area: "Calf of the foot resting against the wall", region: "Lower body" },
 ] as const;
 
 export const stretchMoves = [
@@ -11,6 +20,15 @@ export const stretchMoves = [
   { id: '0613', name: 'Side-lying quad stretch', target: 'quads', equipment: 'mat optional', gif_url: 'videos/0613-BWnJR72.gif' },
   { id: '1377', name: 'Straight-leg wall calf stretch', target: 'calves', equipment: 'wall', gif_url: 'videos/1377-m0tCHqc.gif' },
   { id: '1365', name: 'Standing upper-back reach', target: 'upper back', equipment: 'body weight', gif_url: 'videos/1365-GSDioYu.gif' },
+  { id: '0669', name: "Cross-body shoulder stretch", target: "delts", equipment: "body weight", gif_url: 'videos/0669-xifhB5W.gif' },
+  { id: '0643', name: "Standing overhead triceps stretch", target: "triceps", equipment: "body weight", gif_url: 'videos/0643-Z5YStHW.gif' },
+  { id: '1403', name: "Standing side-neck stretch", target: "traps", equipment: "body weight", gif_url: 'videos/1403-x2chWLO.gif' },
+  { id: '1167', name: "Dynamic chest opener", target: "pectorals", equipment: "body weight", gif_url: 'videos/1167-3uj0Ozg.gif' },
+  { id: '1346', name: "Kneeling lat stretch", target: "lats", equipment: "mat optional", gif_url: 'videos/1346-f38OEuO.gif' },
+  { id: '0794', name: "Standing side bend stretch", target: "lats", equipment: "body weight", gif_url: 'videos/0794-1jXLYEw.gif' },
+  { id: '2567', name: "Seated figure-four stretch", target: "glutes", equipment: "chair or bench", gif_url: 'videos/2567-QY39eBr.gif' },
+  { id: '2571', name: "Rocking frog stretch", target: "adductors", equipment: "mat optional", gif_url: 'videos/2571-2Dk4xQV.gif' },
+  { id: '1407', name: "Toes-up wall calf stretch", target: "calves", equipment: "wall", gif_url: 'videos/1407-PzNxakt.gif' },
 ];
 
 export const stretchGuides = {
@@ -37,5 +55,59 @@ export const stretchGuides = {
     url: 'https://www.youtube.com/watch?v=Cus9IRgnvcY',
     cues: ['Clasp your hands in front of you and gently reach forward.', 'Let your shoulder blades move apart and keep your neck relaxed.'],
     avoid: 'Jerking forward or forcing a stretch that causes pain.',
+  },
+  '0669': {
+    title: "Julie Lohre · Cross-body shoulder stretch",
+    url: 'https://www.youtube.com/watch?v=BhqrrSRg1Uc',
+    cues: ["Bring one arm gently across your chest at shoulder height.", "Support the upper arm with your other arm and keep the shoulder relaxed."],
+    avoid: "Shrugging or pressing directly on the elbow joint.",
+  },
+  '0643': {
+    title: "Lyfta · Standing overhead triceps stretch",
+    url: 'https://lyfta.app/exercise/overhead-triceps-stretch-6r1',
+    cues: ["Lift one arm and bend the elbow so the hand drops behind your head.", "Use the other hand to guide the raised elbow gently inward."],
+    avoid: "Pulling hard or arching your lower back.",
+  },
+  '1403': {
+    title: "Lyfta · Neck side stretch",
+    url: 'https://lyfta.app/exercise/neck-side-stretch-79z',
+    cues: ["Keep both shoulders relaxed and look forward.", "Gently tilt one ear toward its shoulder, then return to center."],
+    avoid: "Pulling on your head or pushing through pain, dizziness or tingling.",
+  },
+  '1167': {
+    title: "PhysiHub · Lateral arm swings",
+    url: 'https://www.youtube.com/watch?v=BHmBWVRDbXw',
+    cues: ["Bring your arms forward at roughly shoulder height, then open them out to the sides.", "Repeat slowly through a comfortable range rather than holding the position."],
+    avoid: "Snapping the arms back or forcing them behind your shoulders.",
+  },
+  '1346': {
+    title: "Lyfta · Kneeling lat stretch",
+    url: 'https://lyfta.app/exercise/kneeling-lat-stretch-78s',
+    cues: ["From hands and knees, reach one arm forward low to the floor.", "Ease your chest down until you feel a gentle pull along that side."],
+    avoid: "Forcing your shoulder down or twisting to reach farther.",
+  },
+  '0794': {
+    title: "Lyfta · Standing lateral stretch",
+    url: 'https://lyfta.app/exercise/standing-lateral-stretch-6vi',
+    cues: ["Rest one hand lightly behind your head and let the other arm relax.", "Lean sideways away from the raised elbow without turning your chest."],
+    avoid: "Pulling on the neck or tipping forward.",
+  },
+  '2567': {
+    title: "Lyfta · Seated piriformis stretch",
+    url: 'https://lyfta.app/exercise/seated-piriformis-stretch-7cu',
+    cues: ["Sit on a stable seat with one ankle resting across the opposite thigh.", "Hinge forward slightly from the hips, stopping at a gentle stretch."],
+    avoid: "Pressing down on the raised knee or forcing the lean.",
+  },
+  '2571': {
+    title: "Lyfta · Rocking frog stretch",
+    url: 'https://lyfta.app/exercise/kuzunungusa-frog-stretch-7cy',
+    cues: ["Start on your knees and forearms; widen your knees only as far as comfortable.", "Rock the hips back a little, then come forward under control."],
+    avoid: "Forcing the knees wider or pushing into hip or groin pain.",
+  },
+  '1407': {
+    title: "Lyfta · Toes-up wall calf stretch",
+    url: 'https://lyfta.app/exercise/calf-push-stretch-with-hands-against-wall-79d',
+    cues: ["Place the ball of one foot against the wall with the heel on the floor.", "Hold the wall for balance and ease forward until you feel a gentle calf stretch."],
+    avoid: "Bouncing or forcing the ankle farther.",
   },
 };
