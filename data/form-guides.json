@@ -10,14 +10,14 @@
     "qualifier": "Seated dumbbell demo; standing is a different setup."
   },
   "3200": {
-    "title": "PureGym · Landmine T-bar row",
-    "url": "https://www.youtube.com/watch?v=hYo72r8Ivso",
+    "title": "Lyfta · Lever bent-over row with V-bar",
+    "url": "https://lyfta.app/exercise/lever-bent-over-row-with-v-bar-8k4",
     "cues": [
       "Straddle the bar and hold a steady hip hinge.",
       "Pull the handle toward your lower ribs, then lower slowly."
     ],
     "avoid": "Using a hip thrust to jerk the bar up.",
-    "qualifier": "Landmine V-bar setup; machine T-bar rows may differ."
+    "qualifier": "Plate-loaded lever setup with a V-bar, matching the animation."
   },
   "3666": {
     "title": "Unbroken Fitness Solutions · Forward incline treadmill walk",
@@ -231,7 +231,8 @@
       "Keep your feet planted and upper back supported.",
       "Lower beside your upper chest with wrists over elbows."
     ],
-    "avoid": "Letting the dumbbells drift behind your elbows."
+    "avoid": "Letting the dumbbells drift behind your elbows.",
+    "qualifier": "The NASM demonstration shows a 45° bench setup."
   },
   "0289": {
     "title": "NASM · Flat dumbbell bench press",
@@ -506,5 +507,15 @@
       "Straighten your elbows, letting the rope ends separate naturally at the bottom."
     ],
     "avoid": "Swinging your shoulders or jerking the rope downward."
+  },
+  "0798": {
+    "title": "PureGym · How to use the stationary bike",
+    "url": "https://www.youtube.com/watch?v=NwwDBARCGgo",
+    "cues": [
+      "Adjust the saddle so your knee stays slightly bent at the bottom of the pedal stroke.",
+      "Stay seated, keep your shoulders relaxed and pedal smoothly."
+    ],
+    "avoid": "Setting the saddle so high that your hips rock with each stroke.",
+    "qualifier": "Upright stationary bike setup and seated pedalling."
   }
 }

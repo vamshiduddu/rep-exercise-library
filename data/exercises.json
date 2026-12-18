@@ -10,7 +10,10 @@
         "https://gymvisual.com/animated-gifs/2082-lever-leg-extension.html"
       ]
     ],
-    "gif_url": "videos/0585-my33uHU.gif"
+    "gif_url": "videos/0585-my33uHU.gif",
+    "aliases": [
+      "Seated leg extension"
+    ]
   },
   {
     "id": "rl-leg-curl",
@@ -28,7 +31,11 @@
         "https://gymvisual.com/animated-gifs/2083-lever-lying-leg-curl.html"
       ]
     ],
-    "gif_url": "videos/0599-Zg3XY7P.gif"
+    "gif_url": "videos/0599-Zg3XY7P.gif",
+    "aliases": [
+      "Seated leg curl",
+      "Lying leg curl"
+    ]
   },
   {
     "id": "rl-db-hip-thrust",
@@ -343,7 +350,12 @@
     "target": "pectorals",
     "equipment": "dumbbell",
     "gif_url": "videos/0314-ns0SIbU.gif",
-    "catalogId": "0314"
+    "catalogId": "0314",
+    "aliases": [
+      "Incline dumbbell press",
+      "45 degree incline dumbbell press",
+      "45° incline dumbbell press"
+    ]
   },
   {
     "id": "0289",
@@ -404,12 +416,17 @@
   },
   {
     "id": "3200",
-    "name": "T-bar row (landmine / V-bar)",
+    "name": "Plate-loaded V-bar row (lever T-bar)",
     "target": "upper back",
-    "equipment": "barbell",
+    "equipment": "leverage machine",
     "gif_url": "videos/3200-LuBEORI.gif",
     "catalogId": "3200",
-    "reference": "Landmine / lever bent-over V-bar reference; your gym’s setup may differ."
+    "reference": "Plate-loaded lever setup. A separate barbell in a landmine attachment is a different setup.",
+    "aliases": [
+      "T-bar row",
+      "Lever bent-over row with V-bar",
+      "Plate loaded T-bar row"
+    ]
   },
   {
     "id": "0238",
@@ -430,12 +447,30 @@
   },
   {
     "id": "3666",
-    "name": "Treadmill walking",
+    "name": "Incline treadmill walking",
     "target": "cardiovascular system",
     "equipment": "leverage machine",
     "gif_url": "videos/3666-rjiM4L3.gif",
     "catalogId": "3666",
-    "reference": "Original animation shows the incline version."
+    "reference": "Original animation shows the incline version.",
+    "aliases": [
+      "Treadmill walking",
+      "Incline treadmill walk"
+    ]
+  },
+  {
+    "id": "0798",
+    "name": "Indoor cycling (upright stationary bike)",
+    "target": "cardiovascular system",
+    "equipment": "stationary bike",
+    "aliases": [
+      "Indoor bicycle",
+      "Exercise bike",
+      "Stationary cycling"
+    ],
+    "gif_url": "videos/0798-a8VDgLw.gif",
+    "catalogId": "0798",
+    "reference": "Upright seated setup; a recumbent bike has a different seat and pedal position."
   },
   {
     "id": "0684",
