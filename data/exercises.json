@@ -598,5 +598,24 @@
       "hip flexors",
       "adductors"
     ]
+  },
+  {
+    "id": "rl-seated-dumbbell-open-close",
+    "name": "Seated dumbbell leg raise (open & close)",
+    "target": "core",
+    "equipment": "mat · stationary dumbbell",
+    "aliases": [
+      "Supported leg raises over dumbbell",
+      "Dumbbell in and out leg raises",
+      "Seated dumbbell leg open close",
+      "Dumbbell leg overs",
+      "Leg tucks over dumbbell"
+    ],
+    "secondaryMuscles": [
+      "hip flexors",
+      "adductors",
+      "abductors"
+    ],
+    "reference": "Trainer variation: both legs meet above the upright dumbbell, then open to its two sides. The weight stays on the floor."
   }
 ]

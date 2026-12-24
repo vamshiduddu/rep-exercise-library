@@ -2,6 +2,10 @@ const gymVisualRoot = 'https://raw.githubusercontent.com/hasaneyldrm/exercises-d
 
 type Visual = { src: string; credit: string };
 export const curatedAnimations: Readonly<Record<string, Visual>> = {
+  'rl-seated-dumbbell-open-close': {
+    src: '/exercise-media/seated-dumbbell-open-close.gif',
+    credit: 'Rep Library · illustrated movement',
+  },
   'rl-incline-cross-body-climber': {
     src: 'https://yourfitpt.com/wp-content/uploads/sites/14486/2024/03/mountain-climbers.gif',
     credit: '© Fit PT',
