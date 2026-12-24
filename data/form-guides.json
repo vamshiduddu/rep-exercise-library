@@ -527,5 +527,36 @@
     ],
     "avoid": "Setting the saddle so high that your hips rock with each stroke.",
     "qualifier": "Upright stationary bike setup and seated pedalling."
+  },
+  "0687": {
+    "title": "PureGym · How to do a Russian twist",
+    "url": "https://www.youtube.com/watch?v=99T1EfpMwPA",
+    "cues": [
+      "Sit with knees bent, feet on the floor and chest tall; lean back slightly.",
+      "Rotate through your torso, reaching hands beside each hip. Move slowly and breathe normally."
+    ],
+    "avoid": "Swinging the arms or forcing a twist through a rounded lower back.",
+    "qualifier": "Bodyweight, feet-down variation; no dumbbell needed."
+  },
+  "rl-incline-cross-body-climber": {
+    "title": "Dr. Christine Pieton, PT, DPT · Incline plank + criss cross",
+    "url": "https://www.youtube.com/watch?v=Qd2WJTkuyRQ",
+    "cues": [
+      "Plant both hands on a stable bench and hold a straight line from shoulders to heels.",
+      "Bring one knee toward the opposite elbow, return the foot and alternate slowly while breathing."
+    ],
+    "avoid": "Hips sagging, bouncing or shifting sideways.",
+    "qualifier": "Hands elevated, feet on the floor, opposite knee drive."
+  },
+  "rl-lying-alternating-knee-raise": {
+    "title": "Fitlopedia · Lying alternate knee raise",
+    "url": "https://www.youtube.com/watch?v=EdreihxOLe8",
+    "cues": [
+      "Lie on a mat with hands beside or under the hips; lift your feet a little and keep the lower back supported.",
+      "Bring one knee toward the torso while the other leg extends; alternate with control and normal breathing."
+    ],
+    "avoid": "Arching the lower back, pulling on your neck or rushing the alternating motion.",
+    "qualifier": "The illustration shows hands behind the head; placing hands under the glutes is another supported setup."
   }
 }
+

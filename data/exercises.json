@@ -553,5 +553,50 @@
     "target": "upper back",
     "equipment": "cable",
     "reference": "Bench-seated variation with a rope attachment."
+  },
+  {
+    "id": "0687",
+    "name": "Russian twist (bodyweight)",
+    "target": "core",
+    "equipment": "body weight",
+    "gif_url": "videos/0687-XVDdcoj.gif",
+    "aliases": [
+      "Russian twists",
+      "Seated Russian twist"
+    ],
+    "secondaryMuscles": [
+      "hip flexors"
+    ]
+  },
+  {
+    "id": "rl-incline-cross-body-climber",
+    "name": "Incline cross-body mountain climber",
+    "target": "core",
+    "equipment": "bench · body weight",
+    "aliases": [
+      "Incline cross-body mountain climbers",
+      "Bench cross body knee drive",
+      "Incline plank criss cross"
+    ],
+    "secondaryMuscles": [
+      "hip flexors",
+      "front deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "rl-lying-alternating-knee-raise",
+    "name": "Lying alternating knee raise",
+    "target": "core",
+    "equipment": "mat · body weight",
+    "aliases": [
+      "Lying alternating knee tucks",
+      "Alternating knee raise",
+      "Lying alternating leg raise"
+    ],
+    "secondaryMuscles": [
+      "hip flexors",
+      "adductors"
+    ]
   }
 ]

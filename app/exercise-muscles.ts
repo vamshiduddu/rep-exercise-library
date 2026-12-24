@@ -34,6 +34,9 @@ const curl: Profile = { primary: ['biceps'], secondary: ['forearms'] };
 const facePull: Profile = { primary: ['rear-delts', 'upper-back'], secondary: ['traps'] };
 const frontRaise: Profile = { primary: ['front-delts'] };
 const exact: Record<string, Profile> = {
+  '0687': { primary: ['obliques', 'abs'], secondary: ['hip-flexors'] },
+  'rl-incline-cross-body-climber': { primary: ['abs', 'obliques'], secondary: ['hip-flexors', 'front-delts', 'triceps'] },
+  'rl-lying-alternating-knee-raise': { primary: ['hip-flexors'], secondary: ['abs', 'obliques', 'adductors'] },
   'rl-military-press': { primary: ['front-delts', 'side-delts'], secondary: ['triceps'] },
   '2137': { primary: ['front-delts', 'side-delts'], secondary: ['triceps'] },
   'rl-upright-row': { primary: ['side-delts', 'traps'], secondary: ['biceps'] },

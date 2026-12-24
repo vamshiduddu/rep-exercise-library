@@ -3,8 +3,9 @@ import {useEffect,useState} from 'react';
 import {exerciseById} from './workouts';
 import styles from './routines.module.css';
 
-const mediaRoot='https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/';
+import { exerciseAnimation } from '../exercise-media';
 const stills:Record<string,{src:string;credit:string}>={
+ 'rl-lying-alternating-knee-raise':{src:'https://weighttraining.guide/wp-content/uploads/2016/10/lying-alternating-leg-raise-resized.png',credit:'© Weight Training Guide'},
  'rl-db-hip-thrust':{src:'https://exercise-dataset.com/images/flat/dumbbell-hip-thrust-peak.webp',credit:'Exercise data by RepDB (repdb.co)'},
  'seated-rope-face-pull':{src:'https://i.ytimg.com/vi/4o3L8rqZsCQ/maxresdefault.jpg',credit:'Video still: Jack Hanrahan Fitness'},
 };
@@ -13,7 +14,8 @@ export function ExercisePreview({id,name}:{id:string;name:string}){
  const [play,setPlay]=useState(false);
  const [broken,setBroken]=useState(false);
  const exercise=exerciseById.get(id);
- const gif=typeof exercise?.gif_url==='string' && /^videos\/[A-Za-z0-9_-]+\.gif$/.test(exercise.gif_url)?mediaRoot+exercise.gif_url:null;
+ const animation=exerciseAnimation(exercise);
+ const gif=animation?.src??null;
  const still=stills[id];
  useEffect(()=>{
    const preference=window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -31,7 +33,7 @@ export function ExercisePreview({id,name}:{id:string;name:string}){
    </div>}
   </div>
   <figcaption>
-   <span>{still?<>{still.credit.startsWith('Exercise data')?<a href="https://repdb.co/">Exercise data by RepDB (repdb.co)</a>:still.credit}</>:gif?(id==='rl-leg-curl'?'Seated variation · © Gym Visual':'Animation © Gym Visual'):exercise?.equipment??'Strength exercise'}</span>
+   <span>{still?<>{still.credit.startsWith('Exercise data')?<a href="https://repdb.co/">Exercise data by RepDB (repdb.co)</a>:still.credit}</>:gif?(id==='rl-leg-curl'?'Seated variation · © Gym Visual':'Animation '+animation?.credit):exercise?.equipment??'Strength exercise'}</span>
    {gif&&!still&&!broken?<button type="button" className={styles.textButton} onClick={()=>setPlay(!play)}>{play?'Hide animation':'Play animation'}</button>:null}
   </figcaption>
  </figure>;
